@@ -751,3 +751,13 @@ table.cmp tbody tr:hover td.ours{background:rgba(255,90,0,.1)}
   min-height: 60px;      /* measured: Google's injected iframe renders 60px tall */
   display: inline-block;
 }
+
+/* Landing pages (templates/landing.html, Dec 2026). Scoped to .page-landing so
+   no existing page changes. Mirrors .svc-detail .inc. */
+.page-landing .inc{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:1fr;gap:10px}
+.page-landing .inc li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;color:var(--paper-dim);line-height:1.55}
+.page-landing .inc svg{width:15px;height:15px;flex:none;margin-top:5px;color:var(--good)}
+.page-landing .cmp th[scope=row]{width:32%;text-align:left}
+.page-landing .cmp td.them{text-align:left}
+.page-landing .answer{margin:22px 0 4px}
+@media (min-width:860px){.page-landing .inc{grid-template-columns:repeat(2,1fr);gap:10px 26px}}

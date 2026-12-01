@@ -1,27 +1,28 @@
 # Agentic AI Automation — full site text
-
-Every page of https://agenticaiautomation.co in one file, generated from the
-live HTML at build time. Prices and timelines are the same ones published on
-the site. Last generated: 2026-08-24.
+Generated from the live templates by tools/build_llms_full.py.
 
 
+## https://agenticaiautomation.co/
 
-========================================================================
-# Home — https://agenticaiautomation.co/
-========================================================================
-
+AI Automation Agency in India | Agentic AI Automation
+Skip to content
 WhatsApp · AI agents · n8n · RPA · documents
 Your business runs 24/7.
 Your team doesn't.
 We build AI employees that answer your WhatsApp, read your documents and run the back office — scoped to one process, quoted at a fixed price, delivered to your repository. Eleven years in enterprise IT, nine of them keeping other people's bots alive after the consultants left.
 WhatsApp us
 Book the free audit
-Fixed price before we start — one process, one date
-Your repository , your cloud, your credentials
-30 days of defect fixing included
-Support is optional — never a dependency
+Fixed price
+before we start — one process, one date
+Your repository
+, your cloud, your credentials
+30 days
+of defect fixing included
+Support is optional
+— never a dependency
 agents — live
-$ agents --now-running
+$
+agents --now-running
 ▸
 enquiry answered · 4s
 documents read · 11 of 11
@@ -29,11 +30,16 @@ written to CRM · validated
 low confidence → review queue
 Sample thread
 A
-Your business agent · online
-Hi, are you open? Wanted to ask about your service. 9:40 PM
-Hi! Yes — happy to help. What are you looking for? 9:40 PM
-Need pricing and what documents you'll want. 9:41 PM
-Document list sent above. I've held 10:00 AM tomorrow for a callback — reply CHANGE if that doesn't suit. 9:41 PM
+Your business
+agent · online
+Hi, are you open? Wanted to ask about your service.
+9:40 PM
+Hi! Yes — happy to help. What are you looking for?
+9:40 PM
+Need pricing and what documents you'll want.
+9:41 PM
+Document list sent above. I've held 10:00 AM tomorrow for a callback — reply CHANGE if that doesn't suit.
+9:41 PM
 One process, one price, one date
 Code in your repo from day one
 Self-hosted, no per-task metering
@@ -50,18 +56,23 @@ Start here
 Most automation projects fail. You already suspected that.
 Four numbers from independent research — not from us. If you have been pitched AI before and it went nowhere, this is why, and it is the reason we work the way we do.
 95%
-of generative-AI pilots produced no measurable return on the P&L. 1
+of generative-AI pilots produced no measurable return on the P&L.
+1
 MIT Project NANDA, 2025
 42%
-of companies scrapped most of their AI initiatives in 2025 — up from 17% the year before. 2
+of companies scrapped most of their AI initiatives in 2025 — up from 17% the year before.
+2
 S&P Global, n=1,000+
 30–50%
-of initial RPA projects fail outright, on EY's own observation. 3
+of initial RPA projects fail outright, on EY's own observation.
+3
 EY, Get Ready For Robots
 56%
-of executives report high regret over their biggest tech purchase of the last two years. 4
+of executives report high regret over their biggest tech purchase of the last two years.
+4
 Gartner, n=1,120
-Nine of our eleven years were spent on the unglamorous half of this industry: keeping bots alive after the consultants left. That experience is why we scope narrow, quote fixed, hand you the repository, and tell you which processes you should not automate at all.
+Nine of our eleven years were spent on the unglamorous half of this industry: keeping bots alive after the consultants left. That experience is why we scope narrow, quote fixed, hand you the repository, and
+tell you which processes you should not automate at all.
 60-second self-check
 Tick every one that happens in your business.
 Nothing is sent anywhere. This is the same list we work through on the audit call — most teams tick four or more.
@@ -74,50 +85,77 @@ You already have bots or workflows, and they break every time a screen or a logi
 Your automation bill climbs with volume because someone else is metering it per task.
 Growth means hiring more people to do more of exactly the same manual work.
 0
-Tick the ones you recognise. Every box is a process we have automated before.
+Tick the ones you recognise.
+Every box is a process we have automated before.
 What we build
 Six services. Every one with a price, a date, and a list of who it is wrong for.
 We scope narrow on purpose. If a process is unstable or an off-the-shelf tool already covers it, we say so on the audit call rather than after the invoice.
-WhatsApp AI Automation Most asked for
+WhatsApp AI Automation
+Most asked for
 A WhatsApp number that answers, qualifies and books without a person reading every message first. Business API provisioning and Meta verification, conversation design reviewed against your actual message history, human handoff with full context when the agent is unsure, CRM write-back, and two weeks of post-launch tuning.
-₹50,000 – ₹1.5L 2–3 weeks
+₹50,000 – ₹1.5L
+2–3 weeks
 Wrong for you if a human has to calculate a quote before any useful reply can be sent.
 AI Agent Development
 Agents scoped to one job with defined inputs, a defined output, and a human checkpoint where the cost of being wrong is high. Process mapping with the people currently doing the task, model selection and prompting against your own data, confidence thresholds, refusal paths, audit logging, and an evaluation dataset you keep.
-₹1.5L – ₹5L 4–6 weeks
+₹1.5L – ₹5L
+4–6 weeks
 Wrong for you if the process has no written rules and no history of past decisions to learn from.
 n8n Workflow Builds
 Self-hosted on your infrastructure, versioned in your repository. Workflows exported as JSON to Git, error handling that identifies the exact step that failed, credentials managed separately from the workflows, and a runbook documenting the failure modes for each one.
-₹40,000 – ₹2L 1–3 weeks
+₹40,000 – ₹2L
+1–3 weeks
 Wrong for you if it is a simple two-step integration — a stock SaaS connector is cheaper.
 UiPath & RPA
 New bots where the rules are stable, and rescue work on bots that keep breaking when a UI changes. Process discovery and feasibility assessment, attended or unattended development in UiPath or Power Automate, selector hardening, Orchestrator setup with exception queues, and a handover that lists the known issues instead of hiding them.
-₹1L – ₹6L 3–8 weeks
+₹1L – ₹6L
+3–8 weeks
 Wrong for you if the process changes monthly — maintenance will cost more than it saves.
 Document Processing
 Invoices, claims, KYC packets and contracts turned into structured data — with a confidence threshold and a review queue for everything below it. Extraction tuned on your documents rather than a demo dataset, per-field confidence scoring, validation against master data before anything is written, and accuracy measured on a held-out set.
-₹1L – ₹4L 3–6 weeks
+₹1L – ₹4L
+3–6 weeks
 Wrong for you if the data already arrives as a feed — an API, EDI or database export.
 RPA to AI Migration
 Moving the brittle parts of an existing estate to AI models while leaving the parts that work alone. Audit ranked by maintenance cost, a keep / migrate / retire recommendation with reasoning for every bot, one bot at a time, parallel running until parity, and a licence reduction plan where one applies.
-Quoted after audit 6–12 weeks
+Quoted after audit
+6–12 weeks
 Wrong for you if you have fewer than five bots and they are working fine.
 WhatsApp AI automation
 WhatsApp already works for you. It is just completely manual.
-It gets read. It gets replies. And every one of those replies costs a person's attention. Research on inbound leads has found average first-response times of around 42 hours, with roughly a quarter of enquiries never answered at all. 5 An agent on your number closes that gap without pretending to be a human.
-Answers, qualifies and books Conversation design built from your real message history, not a generic script.
-Collects documents in the chat Reads the photo the customer sends, spots what is missing, asks for exactly that.
-Hands over with full context When it is unsure, a named person gets the thread and the reason it stopped — it does not guess.
-Templates handled properly Meta verification, template categories and opt-in rules are part of setup, not your problem after launch.
-Build time 2–3 weeks
-Fixed price ₹50k–₹1.5L
-Post-launch 2 wks tuning
-Runs on Your number
-Data lands in Your CRM
-Best fit 50+ chats/day
+It gets read. It gets replies. And every one of those replies costs a person's attention. Research on inbound leads has found average first-response times of around 42 hours, with roughly a quarter of enquiries never answered at all.
+5
+An agent on your number closes that gap without pretending to be a human.
+Answers, qualifies and books
+Conversation design built from your real message history, not a generic script.
+Collects documents in the chat
+Reads the photo the customer sends, spots what is missing, asks for exactly that.
+Hands over with full context
+When it is unsure, a named person gets the thread and the reason it stopped — it does not guess.
+Templates handled properly
+Meta verification, template categories and opt-in rules are part of setup, not your problem after launch.
+Build time
+2–3 weeks
+Fixed price
+₹50k–₹1.5L
+Post-launch
+2 wks tuning
+Runs on
+Your number
+Data lands in
+Your CRM
+Best fit
+50+ chats/day
 One thing we will not tell you
-Every WhatsApp agency quotes a 98% open rate . That figure originated in a vendor's own marketing and has never been published with a methodology or a sample size. Independent operator data puts real-world read rates closer to 60–80% , and far lower on unsegmented broadcasts. 6 We would rather measure yours after launch than quote a number neither of us can check.
-Built on the official WhatsApp Business Platform. Meta bills per delivered message; rates differ by country and India's marketing rate changed on 1 January 2026 — we walk you through your actual cost at audit. 7
+Every WhatsApp agency quotes a
+98% open rate
+. That figure originated in a vendor's own marketing and has never been published with a methodology or a sample size. Independent operator data puts real-world read rates closer to
+60–80%
+, and far lower on unsegmented broadcasts.
+6
+We would rather measure yours after launch than quote a number neither of us can check.
+Built on the official WhatsApp Business Platform. Meta bills per delivered message; rates differ by country and India's marketing rate changed on 1 January 2026 — we walk you through your actual cost at audit.
+7
 How an engagement runs
 Four steps. The first one is free and the last one is you not needing us.
 No discovery phase that bills for three months. No transformation programme. One process, taken all the way to done.
@@ -183,37 +221,82 @@ Documentation, runbook, and everything already yours
 Ask any vendor these
 Ten questions worth asking before you sign anything. Ours are answered below.
 Print this list and put it to every agency you speak to, us included. The answers tell you far more than a portfolio does.
-01 Who owns the code, and how do you hand it over? You do, from day one. It is built in your repository and your cloud account, not ours. There is nothing to transfer at the end because it was never held anywhere else.
-02 Whose name does the WhatsApp number sit under inside Meta? Yours. We do the Business API provisioning and Meta verification, but the number, the Business Manager and the assets stay in your name. You never need our permission to keep using your own channel.
-03 Who pays for the AI API, and whose key is it? Your account, your key, your bill — visible to you in real time. We do not resell tokens with a margin on top, and you can see exactly what a month of running actually costs.
-04 What happens the day we stop working together? Nothing stops. Documentation and a runbook are standard deliverables. Support is optional by design — if you never call us again, the thing we built keeps running.
-05 What does the agent do when it does not know the answer? It stops. Every build has a confidence threshold, a refusal path and a review queue underneath it. A named person gets the case with the full context and the reason it was escalated. It is designed to hand over, not to guess.
-06 How will we know whether this actually worked? The measurement method is agreed at scoping, before the build, using a number you already track. For document work, accuracy is measured on a held-out dataset you keep and can re-run yourself later.
-07 What does it cost to change something three months after go-live? Because the workflows are in your repository and documented, small changes are something your own team can make. Where you want us, it is quoted per change — we do not hold edits hostage to a retainer.
-08 What happens to the bill if our volume multiplies by five? Our fee does not move — it was fixed for the build. Self-hosted n8n has no per-task metering. What does scale is your model and messaging usage, billed directly by the provider at their published rates, which we walk you through at audit.
-09 Where are our customers' conversations stored? On infrastructure in your accounts, in a region you choose. We work with clients in India, the UK, the US, the UAE, Singapore and Saudi Arabia, and data residency is settled at scoping rather than discovered later.
-10 What are you recommending we do not automate? There is always something, and you will hear it on the free audit call. Processes that change monthly, work with no written rules, anything already handled by a tool you own. We turn work down when the maintenance would cost more than the saving.
+01
+Who owns the code, and how do you hand it over?
+You do, from day one. It is built in
+your
+repository and
+your
+cloud account, not ours. There is nothing to transfer at the end because it was never held anywhere else.
+02
+Whose name does the WhatsApp number sit under inside Meta?
+Yours. We do the Business API provisioning and Meta verification, but the number, the Business Manager and the assets stay in your name.
+You never need our permission to keep using your own channel.
+03
+Who pays for the AI API, and whose key is it?
+Your account, your key, your bill — visible to you in real time. We do not resell tokens with a margin on top, and you can see exactly what a month of running actually costs.
+04
+What happens the day we stop working together?
+Nothing stops. Documentation and a runbook are standard deliverables.
+Support is optional by design
+— if you never call us again, the thing we built keeps running.
+05
+What does the agent do when it does not know the answer?
+It stops. Every build has a confidence threshold, a refusal path and a review queue underneath it. A named person gets the case with the full context and the reason it was escalated.
+It is designed to hand over, not to guess.
+06
+How will we know whether this actually worked?
+The measurement method is agreed at scoping, before the build, using a number you already track. For document work, accuracy is measured on a held-out dataset you keep and can re-run yourself later.
+07
+What does it cost to change something three months after go-live?
+Because the workflows are in your repository and documented, small changes are something your own team can make. Where you want us, it is quoted per change —
+we do not hold edits hostage to a retainer.
+08
+What happens to the bill if our volume multiplies by five?
+Our fee does not move — it was fixed for the build. Self-hosted n8n has no per-task metering. What does scale is your model and messaging usage, billed directly by the provider at their published rates, which we walk you through at audit.
+09
+Where are our customers' conversations stored?
+On infrastructure in your accounts, in a region you choose. We work with clients in India, the UK, the US, the UAE, Singapore and Saudi Arabia, and data residency is settled at scoping rather than discovered later.
+10
+What are you recommending we do
+not
+automate?
+There is always something, and you will hear it on the free audit call. Processes that change monthly, work with no written rules, anything already handled by a tool you own.
+We turn work down when the maintenance would cost more than the saving.
 Where we have done this before
 Six sectors, and the one process we would start with in each.
 Banking, healthcare, law, logistics and manufacturing — the sectors behind eleven years of enterprise IT and nine years of RPA across India, the UK and the Middle East.
 Healthcare & clinics
-Pain No-shows and intake forms that eat the front desk's morning.
-Fix Appointment reminders and pre-consultation intake on WhatsApp. Controlled trials show two reminders beat one on attendance. 8
+Pain
+No-shows and intake forms that eat the front desk's morning.
+Fix
+Appointment reminders and pre-consultation intake on WhatsApp. Controlled trials show two reminders beat one on attendance.
+8
 E-commerce & D2C
-Pain Slow replies to enquiries and endless "where is my order" messages.
-Fix Enquiry qualification and order-status answering on WhatsApp, written back to your store and CRM.
+Pain
+Slow replies to enquiries and endless "where is my order" messages.
+Fix
+Enquiry qualification and order-status answering on WhatsApp, written back to your store and CRM.
 Law firms
-Pain Associates burning billable hours on first-pass document review.
-Fix Document intake, classification and clause extraction, with a review queue below the confidence threshold.
+Pain
+Associates burning billable hours on first-pass document review.
+Fix
+Document intake, classification and clause extraction, with a review queue below the confidence threshold.
 Manufacturing
-Pain Three-way matching of purchase orders, invoices and goods receipts, by hand.
-Fix Purchase order and goods-receipt matching in UiPath or Power Automate, with an exception queue.
+Pain
+Three-way matching of purchase orders, invoices and goods receipts, by hand.
+Fix
+Purchase order and goods-receipt matching in UiPath or Power Automate, with an exception queue.
 Logistics
-Pain Paper proof-of-delivery re-keyed from photographs, days after the fact.
-Fix Proof-of-delivery capture and exception handling, validated against master data before it is written.
+Pain
+Paper proof-of-delivery re-keyed from photographs, days after the fact.
+Fix
+Proof-of-delivery capture and exception handling, validated against master data before it is written.
 Professional services
-Pain Revenue leaking through unbilled time and a pipeline nobody has updated.
-Fix Timesheet chasing, proposal assembly and CRM hygiene as self-hosted n8n workflows.
+Pain
+Revenue leaking through unbilled time and a pipeline nobody has updated.
+Fix
+Timesheet chasing, proposal assembly and CRM hygiene as self-hosted n8n workflows.
 What it costs
 Published, because you should not have to sit through a call to learn the range.
 Every engagement is quoted at a fixed price against a written scope. These are the bands almost everything lands inside.
@@ -226,33 +309,70 @@ Several connected processes across a function — document pipeline plus review 
 Ongoing support · optional
 ₹15,000 – ₹40,000/mo
 Monitoring, tuning and change requests. Genuinely optional — 30 days of defect fixing is already included, and the runbook is written so your team can take it on instead.
-Typical delivery is four weeks. Model and messaging usage is billed to you directly by the provider at their published rates — we take no margin on it, and we walk you through the real monthly figure on the audit call before you commit to anything.
-The work is real. The numbers go up when the client signs them off.
-Our rule is that a case study names the client, states how the result was measured, and carries written approval from that client before it goes online. Four builds are documented in full on the portfolio page — the workflow, the architecture, the failure paths and the capacity each was sized for — and none of them carries an outcome figure a client has not approved. Two engagements are in that approval process now. Until they clear it, no anonymous "a leading NBFC" stories and no round numbers nobody can check.
-What we can do instead: on the audit call we will talk through comparable deployments in detail under NDA, including the parts that went badly. Given that 95% of AI pilots return nothing measurable 1 and more than half of tech buyers regret their last big purchase, 4 we would rather earn the first hour of your scepticism than spend it.
+Typical delivery is four weeks.
+Model and messaging usage is billed to you directly by the provider at their published rates — we take no margin on it, and we walk you through the real monthly figure on the audit call before you commit to anything.
+We have no case studies published. That is deliberate, and it is temporary.
+Our rule is that a case study names the client, states how the result was measured, and carries written approval from that client before it goes online.
+Two engagements are in that approval process now.
+Until they clear it, this page stays empty rather than filling up with anonymous "a leading NBFC" stories and round numbers nobody can check.
+What we can do instead: on the audit call we will talk through comparable deployments in detail under NDA, including the parts that went badly. Given that
+95% of AI pilots return nothing measurable
+1
+and more than half of tech buyers regret their last big purchase,
+4
+we would rather earn the first hour of your scepticism than spend it.
 Who you are actually hiring
 A small senior team in Faridabad. No branches, no bench.
 Not a staffing agency, not a reseller, not a large consultancy. We take a limited number of engagements at a time because the work is done by the people you meet on the audit call.
-India United Kingdom United States
-UAE Singapore Saudi Arabia
+India
+United Kingdom
+United States
+UAE
+Singapore
+Saudi Arabia
 Remote delivery with overlapping working hours by arrangement. One office, in Faridabad, Haryana.
-11 yrs in enterprise IT — banking, healthcare and logistics.
-9 yrs building RPA and automation for banks, hospitals, law firms and logistics operators across India, the UK and the Middle East.
-Tools UiPath, Power Automate, n8n , and the AI model layer on top of them.
-Why Most of those nine years went on the unglamorous half of automation: keeping bots alive after the consultants left. This company exists because that half is where projects are actually won or lost.
-We say no To unstable processes, to work an existing tool already covers, to anonymous case studies, and to anything that would make you permanently dependent on us.
+11 yrs
+in
+enterprise IT
+— banking, healthcare and logistics.
+9 yrs
+building
+RPA and automation
+for banks, hospitals, law firms and logistics operators across India, the UK and the Middle East.
+Tools
+UiPath, Power Automate, n8n
+, and the AI model layer on top of them.
+Why
+Most of those nine years went on
+the unglamorous half of automation: keeping bots alive after the consultants left.
+This company exists because that half is where projects are actually won or lost.
+We say no
+To unstable processes, to work an existing tool already covers, to anonymous case studies, and to
+anything that would make you permanently dependent on us.
 Straight answers
 The questions that come up on nearly every call.
 Will this replace our staff?
-Not in the engagements we run. We automate the copy-paste half — the retyping, the chasing, the "did anyone reply to this" half. Surveys put manual data entry alone at nine-plus hours per employee per week , with around 60% of people reporting burnout from repetitive data work. 9 That is the part we take. Judgement work still needs the person, and it gets more of their attention once the retyping stops.
+Not in the engagements we run. We automate the copy-paste half — the retyping, the chasing, the "did anyone reply to this" half. Surveys put manual data entry alone at
+nine-plus hours per employee per week
+, with around 60% of people reporting burnout from repetitive data work.
+9
+That is the part we take. Judgement work still needs the person, and it gets more of their attention once the retyping stops.
 We tried automation before and it broke. Why is this different?
-Because that is the problem we were hired to fix for nine years before starting this. The failure mode is almost never the build — it is silent failure after handover: a schedule that stops firing, a token that expires and returns a polite empty response, a screen that changes and a selector that no longer matches. Every build we deliver has step-level error handling, an exception queue and a runbook that names the failure modes per workflow. Nothing goes out with only the happy path tested.
+Because that is the problem we were hired to fix for nine years before starting this. The failure mode is almost never the build — it is
+silent failure
+after handover: a schedule that stops firing, a token that expires and returns a polite empty response, a screen that changes and a selector that no longer matches. Every build we deliver has step-level error handling, an exception queue and a runbook that names the failure modes per workflow. Nothing goes out with only the happy path tested.
 Do we have to replace our existing software?
 No. Agents work on top of what you already use — your CRM, ERP, accounting software, shared drives and your existing WhatsApp number. Replacing a working system is usually the most expensive possible way to fix a process problem, and we will say so.
 What if the agent gives a customer wrong information — who is liable?
-You are, legally, and that is exactly why we build the way we do. In February 2024 a tribunal in British Columbia rejected an airline's argument that it was not responsible for what its own chatbot told a passenger. 10 Every agent we ship has a confidence threshold, a refusal path and a review queue, and the scope of what it is permitted to state on its own is agreed with you in writing before launch.
+You are, legally, and that is exactly why we build the way we do. In February 2024 a tribunal in British Columbia rejected an airline's argument that it was not responsible for what its own chatbot told a passenger.
+10
+Every agent we ship has a confidence threshold, a refusal path and a review queue, and the scope of what it is permitted to state on its own is agreed with you in writing before launch.
 How long does it take?
-Typical delivery is four weeks. A narrow single-process build can be 7–10 days. UiPath work runs 3–8 weeks and a bot-estate migration 6–12. You get the specific date in the scope document before any work begins — for context, Deloitte's survey of 400 firms found 63% of RPA projects missed their delivery deadlines , 11 which is precisely why we commit to one in writing.
+Typical delivery is four weeks. A narrow single-process build can be 7–10 days. UiPath work runs 3–8 weeks and a bot-estate migration 6–12. You get the specific date in the scope document before any work begins — for context, Deloitte's survey of 400 firms found
+63% of RPA projects missed their delivery deadlines
+,
+11
+which is precisely why we commit to one in writing.
 Is n8n really better than Zapier or Make?
 For some things, and not for others. Self-hosted n8n makes sense when you are paying meaningfully per task, when you need data to stay on your own infrastructure, or when you want the workflows in your Git repository. For a simple two-step integration, a stock SaaS connector is cheaper and we will tell you to use one.
 Can you work with our data protection and compliance requirements?
@@ -265,9 +385,12 @@ Forty-five minutes, no charge, no deck. You will get a straight answer on whethe
 WhatsApp +91 79828 81739
 Book the audit
 Email us
-Email Contact@agenticAiAutomation.co
-Office Faridabad, Haryana, India
-Serving India · UK · US · UAE · Singapore · Saudi Arabia
+Email
+Contact@agenticAiAutomation.co
+Office
+Faridabad, Haryana, India
+Serving
+India · UK · US · UAE · Singapore · Saudi Arabia
 Follow the build
 We publish what we learn, including the failures.
 Workflow teardowns, honest post-mortems, and the odd rant about per-task pricing. Pick your channel.
@@ -281,21 +404,44 @@ Pinterest
 Reddit
 Tumblr
 Email
-Email Contact@agenticAiAutomation.co
-WhatsApp +91 79828 81739
-Office Faridabad, Haryana, India
+Email
+Contact@agenticAiAutomation.co
+WhatsApp
++91 79828 81739
+Office
+Faridabad, Haryana, India
 Sources for every figure on this page
-MIT Project NANDA, The GenAI Divide: State of AI in Business 2025 — 95% of generative-AI pilots showed no measurable P&L return. Coverage
-S&P Global Market Intelligence, 2025, n=1,000+ — 42% of businesses scrapped most AI initiatives, up from 17% in 2024. CIO Dive
-EY, Get Ready For Robots — "we have seen as many as 30 to 50% of initial RPA projects fail." PDF
-Gartner, survey of 1,120 executives — 56% report high regret over their largest tech purchase in the last two years. Coverage
-Oldroyd, McElheran & Elkington, The Short Life of Online Sales Leads , Harvard Business Review, 2011 — 2,241 US companies audited; average first response 42 hours; 23% never responded. HBR
-Analysis of the "98% open rate" claim, which originates in vendor marketing with no published methodology; operator data across 40 campaigns puts real read rates at roughly 60–94% depending on list quality. Analysis
-Meta, WhatsApp Business Platform pricing — per-delivered-message billing since 1 July 2025; rates vary by country; India marketing rate increase effective 1 January 2026. Meta docs
-Randomised trial, 54,066 visits across 25 primary-care clinics — no-show rate 4.4% with two reminders vs 5.3–5.8% with one ( P <.001). AJMC
-QuestionPro for Parseur, July 2025, n=500 US professionals — 9+ hours per week on manual data transfer; ~60% report burnout from repetitive data tasks. Release
-Moffatt v. Air Canada , BC Civil Resolution Tribunal, 19 February 2024 — airline held responsible for information its chatbot provided. CBC
-Deloitte Global Robotics Survey, 400 firms — 63% did not meet RPA delivery deadlines. Forbes
+MIT Project NANDA,
+The GenAI Divide: State of AI in Business 2025
+— 95% of generative-AI pilots showed no measurable P&L return.
+Coverage
+S&P Global Market Intelligence, 2025, n=1,000+ — 42% of businesses scrapped most AI initiatives, up from 17% in 2024.
+CIO Dive
+EY,
+Get Ready For Robots
+— "we have seen as many as 30 to 50% of initial RPA projects fail."
+PDF
+Gartner, survey of 1,120 executives — 56% report high regret over their largest tech purchase in the last two years.
+Coverage
+Oldroyd, McElheran & Elkington,
+The Short Life of Online Sales Leads
+, Harvard Business Review, 2011 — 2,241 US companies audited; average first response 42 hours; 23% never responded.
+HBR
+Analysis of the "98% open rate" claim, which originates in vendor marketing with no published methodology; operator data across 40 campaigns puts real read rates at roughly 60–94% depending on list quality.
+Analysis
+Meta, WhatsApp Business Platform pricing — per-delivered-message billing since 1 July 2025; rates vary by country; India marketing rate increase effective 1 January 2026.
+Meta docs
+Randomised trial, 54,066 visits across 25 primary-care clinics — no-show rate 4.4% with two reminders vs 5.3–5.8% with one (
+P
+<.001).
+AJMC
+QuestionPro for Parseur, July 2025, n=500 US professionals — 9+ hours per week on manual data transfer; ~60% report burnout from repetitive data tasks.
+Release
+Moffatt v. Air Canada
+, BC Civil Resolution Tribunal, 19 February 2024 — airline held responsible for information its chatbot provided.
+CBC
+Deloitte Global Robotics Survey, 400 firms — 63% did not meet RPA delivery deadlines.
+Forbes
 Chat with an agent
 Online now · replies in seconds
 Book the free 45-min audit
@@ -310,15 +456,19 @@ Message us — an agent answers in seconds
 Free 45-minute audit, no deck
 Nights, weekends, festival holidays
 
+## https://agenticaiautomation.co/services
 
-========================================================================
-# Services — https://agenticaiautomation.co/services
-========================================================================
-
-Services
+WhatsApp AI Automation, n8n & RPA Services | Prices Listed
+Skip to content
 What we build
 Six services. Every one with a price, a date, and a list of who it is wrong for.
 We scope narrow on purpose. If a process is unstable, or an off-the-shelf tool already covers it, we say so on the audit call rather than after the invoice. Every engagement is fixed price against a written scope, delivered into your own repository.
+New:
+Custom ERP & CRM development, from ₹35,000
+·
+WhatsApp ERP & automation suite
+·
+AI agents, RPA & n8n: which tool for which job
 WhatsApp AI Automation
 A WhatsApp number that answers, qualifies and books without a person reading every message first.
 What is included
@@ -327,10 +477,14 @@ Conversation design reviewed against your actual message history
 Human handoff with full context when the agent is unsure
 CRM write-back
 Two weeks of post-launch tuning
-Price ₹50,000 – ₹1.5L
-Timeline 2–3 weeks
-Next step Free 45-min audit
-Wrong for you if a human has to calculate a quote before any useful reply can be sent.
+Price
+₹50,000 – ₹1.5L
+Timeline
+2–3 weeks
+Next step
+Free 45-min audit
+Wrong for you if
+a human has to calculate a quote before any useful reply can be sent.
 AI Agent Development
 Agents scoped to one job with defined inputs, a defined output, and a human checkpoint where the cost of being wrong is high.
 What is included
@@ -339,10 +493,14 @@ Model selection and prompting against your own data
 Confidence thresholds and refusal paths
 Audit logging
 An evaluation dataset you keep
-Price ₹1.5L – ₹5L
-Timeline 4–6 weeks
-Next step Free 45-min audit
-Wrong for you if the process has no written rules and no history of past decisions to learn from.
+Price
+₹1.5L – ₹5L
+Timeline
+4–6 weeks
+Next step
+Free 45-min audit
+Wrong for you if
+the process has no written rules and no history of past decisions to learn from.
 n8n Workflow Builds
 Self-hosted on your infrastructure, versioned in your repository.
 What is included
@@ -351,10 +509,14 @@ Error handling that identifies the exact step that failed
 Credentials managed separately from the workflows
 A runbook documenting the failure modes for each one
 No per-task metering from us
-Price ₹40,000 – ₹2L
-Timeline 1–3 weeks
-Next step Free 45-min audit
-Wrong for you if it is a simple two-step integration — a stock SaaS connector is cheaper.
+Price
+₹40,000 – ₹2L
+Timeline
+1–3 weeks
+Next step
+Free 45-min audit
+Wrong for you if
+it is a simple two-step integration — a stock SaaS connector is cheaper.
 UiPath & RPA
 New bots where the rules are stable, and rescue work on bots that keep breaking when a UI changes.
 What is included
@@ -363,10 +525,14 @@ Attended or unattended development in UiPath or Power Automate
 Selector hardening
 Orchestrator setup with exception queues
 A handover that lists the known issues instead of hiding them
-Price ₹1L – ₹6L
-Timeline 3–8 weeks
-Next step Free 45-min audit
-Wrong for you if the process changes monthly — maintenance will cost more than it saves.
+Price
+₹1L – ₹6L
+Timeline
+3–8 weeks
+Next step
+Free 45-min audit
+Wrong for you if
+the process changes monthly — maintenance will cost more than it saves.
 Document Processing
 Invoices, claims, KYC packets and contracts turned into structured data — with a confidence threshold and a review queue for everything below it.
 What is included
@@ -374,10 +540,14 @@ Extraction tuned on your documents rather than a demo dataset
 Per-field confidence scoring
 Validation against master data before anything is written
 Accuracy measured on a held-out set
-Price ₹1L – ₹4L
-Timeline 3–6 weeks
-Next step Free 45-min audit
-Wrong for you if the data already arrives as a feed — an API, EDI or database export.
+Price
+₹1L – ₹4L
+Timeline
+3–6 weeks
+Next step
+Free 45-min audit
+Wrong for you if
+the data already arrives as a feed — an API, EDI or database export.
 RPA to AI Migration
 Moving the brittle parts of an existing estate to AI models while leaving the parts that work alone.
 What is included
@@ -386,17 +556,29 @@ A keep / migrate / retire recommendation with reasoning for every bot
 One bot at a time
 Parallel running until parity
 A licence reduction plan where one applies
-Price Quoted after audit
-Timeline 6–12 weeks
-Next step Free 45-min audit
-Wrong for you if you have fewer than five bots and they are working fine.
+Price
+Quoted after audit
+Timeline
+6–12 weeks
+Next step
+Free 45-min audit
+Wrong for you if
+you have fewer than five bots and they are working fine.
 Pricing bands
 What engagements actually cost.
 Published because you should not have to sit through a call to find out whether we are in your range.
-One focused process ₹50,000 – ₹1.5L A single process, scoped narrow, quoted at a fixed price with a delivery date in writing before work starts.
-Multi-process department build ₹2.5L – ₹8L Several connected processes across one department. Typical delivery is four weeks per process, sequenced rather than run in parallel.
-Ongoing support (optional) ₹15,000 – ₹40,000/month Optional by design. Thirty days of defect fixing is already included in every build, and nothing we ship depends on a retainer to keep running.
-Typical delivery is four weeks. Model and messaging usage is billed to you directly by the provider, with no margin taken by us. Every engagement is quoted against one process, one price and one date, written down before work starts.
+One focused process
+₹50,000 – ₹1.5L
+A single process, scoped narrow, quoted at a fixed price with a delivery date in writing before work starts.
+Multi-process department build
+₹2.5L – ₹8L
+Several connected processes across one department. Typical delivery is four weeks per process, sequenced rather than run in parallel.
+Ongoing support (optional)
+₹15,000 – ₹40,000/month
+Optional by design. Thirty days of defect fixing is already included in every build, and nothing we ship depends on a retainer to keep running.
+Typical delivery is four weeks. Model and messaging usage is billed to you directly by the provider, with
+no margin taken
+by us. Every engagement is quoted against one process, one price and one date, written down before work starts.
 Straight answers
 What clients ask before they commit.
 Who pays for the AI model usage?
@@ -418,129 +600,54 @@ WhatsApp +91 79828 81739
 Book the audit
 See it by industry
 
+## https://agenticaiautomation.co/case-studies
 
-========================================================================
-# Industries — https://agenticaiautomation.co/industries
-========================================================================
-
-Industries
-Where this lands
-Six sectors, and the one process we would start with in each.
-Automation goes wrong when it is bought as a category rather than aimed at a process. These are the processes we would open with in each sector, and the service that delivers them. If your worst process is not on this list, it is still worth forty-five minutes.
-Healthcare & clinics
-The pain No-shows, and intake forms eating the front desk's morning.
-Where we start Appointment reminders and pre-consultation intake on WhatsApp.
-Service WhatsApp AI Automation
-An AJMC randomised trial across 54,066 appointments found two reminders beat one — 4.4% no-shows against 5.3–5.8%. It is a small margin, and it is the kind of number worth measuring on your own data rather than taking from a brochure.
-E-commerce & D2C
-The pain Slow replies, and an endless stream of “where is my order”.
-Where we start Enquiry qualification and order-status answering.
-Service WhatsApp AI Automation
-Harvard Business Review's study of B2B response times put the average first response at 42 hours, with 23% of companies never responding at all. Overnight enquiries are where most of that is lost.
-Law firms
-The pain Associates spending their week on first-pass document review.
-Where we start Document intake, classification and clause extraction.
-Service Document Processing
-Extraction runs with a per-field confidence score and a review queue underneath it. Anything the model is unsure about goes to a person rather than into the file.
-Manufacturing
-The pain Manual three-way purchase-order matching.
-Where we start Purchase order and goods-receipt matching in UiPath or Power Automate.
-Service UiPath & RPA
-Stable, rule-bound and high-volume — the conditions under which RPA actually holds up. If the process changes monthly we will tell you not to automate it.
-Logistics
-The pain Paper proof-of-delivery re-keyed from photographs.
-Where we start POD capture and exception handling.
-Service Document Processing
-The exception path matters more than the happy path here. Every build ships with an exception queue and a runbook naming the failure modes.
-Professional services
-The pain Unbilled time, and a pipeline that goes stale.
-Where we start Timesheet chasing, proposal assembly and CRM hygiene in n8n.
-Service n8n Workflow Builds
-Self-hosted on your own infrastructure and versioned in your repository, so the bill does not climb with volume.
-Start with one process
-Show us the job nobody in your team wants to do.
-Forty-five minutes, no charge, no deck. You will get a straight answer on whether it is worth automating — and if it isn't, you will get that answer too.
-WhatsApp +91 79828 81739
-Book the audit
-See the six services
-
-
-========================================================================
-# About — https://agenticaiautomation.co/about
-========================================================================
-
-About
-Who you are hiring
-A small senior team in Faridabad. No branches, no bench.
-Agentic AI Automation is an automation studio in Faridabad, Haryana. One office. The people on the audit call are the people who do the work, which is the main reason we take a limited number of engagements at a time.
-Eleven years in enterprise IT. Nine of them on RPA.
-Banking, healthcare and logistics — across India, the UK and the Middle East. UiPath, Power Automate, n8n, and the AI model layer above them.
-Most of those nine years went on the unglamorous half of automation: keeping bots alive after the consultants left. That is the experience the whole studio is built around.
-Markets served
-India United Kingdom United States
-UAE Singapore Saudi Arabia
-What we commit to, in writing.
-01 Fixed price and a date , in writing, before work starts.
-02 Code in your repository , your cloud, your credentials — from day one, not at handover.
-03 The WhatsApp number and Meta Business Manager stay in your name .
-04 Your own AI API key and bill — no token reselling, no margin taken.
-05 Self-hosted n8n , with no per-task metering from us.
-06 Thirty days of defect fixing included; support optional, never a dependency.
-07 A confidence threshold, refusal path and review queue on every agent.
-08 The measurement method agreed at scoping , not argued about afterwards.
-How we work
-Four steps, and one of them is us saying no.
-1 Audit
-Forty-five minutes, free, on one process. A straight answer on whether automating it is worth doing — including when the answer is no.
-no charge
-2 Scope and fixed price
-One process, one price, one date. Written down before any work starts.
-in writing
-3 Build in the open
-Repository access from day one and a working demo every week. Not a status deck.
-weekly demo
-4 Handover and exit
-Documentation and a runbook as standard deliverables, with 30 days of defect fixing included. Ongoing support is optional by design.
-exit documented
-We will tell you what not to automate.
-We turn work down when maintenance would cost more than the saving. A process that changes every month, or one with no written rules and no history of past decisions, is not a good automation candidate — and saying so on the call is cheaper for both of us than discovering it in month three.
-There are also no published case studies on this site , deliberately. A case study should name the client, state how the result was measured, and carry written approval before it goes online. Ours are in that process. The full policy is here.
-Start with one process
-Show us the job nobody in your team wants to do.
-Forty-five minutes, no charge, no deck. You will get a straight answer on whether it is worth automating — and if it isn't, you will get that answer too.
-WhatsApp +91 79828 81739
-Book the audit
-See the six services
-
-
-========================================================================
-# Case studies — https://agenticaiautomation.co/case-studies
-========================================================================
-
-Case studies
+Case Studies | The Work, and the Standard We Publish By
+Skip to content
+Client builds, designed end to end
+SEE OUR WORK
+Four automations, built end to end — the flows, the staff-side control room, the capacity limits, and what each one deliberately does not do.
+View the full portfolio ↓
 The honest position
 The work is real. The numbers go up when the client signs them off.
 Four builds are documented in full on the portfolio page — what was scoped, how it was wired, what the staff on the other side of the counter see. What you will not find on them is an outcome figure no client has approved. Those engagements are still in the approval process.
 What we think a case study has to be.
-A case study names the client , states how the result was measured , and carries written approval before it goes online. If it does not do all three, it is marketing copy with a number in it.
+A case study
+names the client
+,
+states how the result was measured
+, and
+carries written approval
+before it goes online. If it does not do all three, it is marketing copy with a number in it.
 That standard rules out most of what the industry publishes. “A leading NBFC saw a 70% reduction in handling time” tells you nothing you can check: not who, not measured against what baseline, not over what period, not who decided what counted as handled. We are not going to write those.
+So the portfolio describes the
+build
+— the workflow, the architecture, the failure paths, the capacity it was sized for. It claims no percentage that a client has not put their name to. When one does, their name and their measurement method go up here together.
 Why scepticism is reasonable
 The numbers that make buyers cautious are real.
 Four figures from independent research — the same four on our homepage. They are the reason a vendor asking you to trust an anonymous case study deserves a hard look.
-95% of generative-AI pilots produced no measurable return on the P&L.
+95%
+of generative-AI pilots produced no measurable return on the P&L.
 MIT Project NANDA, 2025
-42% of companies scrapped most of their AI initiatives in 2025 — up from 17% the year before.
+42%
+of companies scrapped most of their AI initiatives in 2025 — up from 17% the year before.
 S&P Global, n=1,000+
-30–50% of initial RPA projects fail outright, on EY's own observation.
+30–50%
+of initial RPA projects fail outright, on EY's own observation.
 EY, Get Ready For Robots
-56% of executives report high regret over their biggest tech purchase of the last two years.
+56%
+of executives report high regret over their biggest tech purchase of the last two years.
 Gartner, n=1,120
 What we can do instead
 Ask us on the call, under NDA.
-Comparable deployments, discussed under NDA. On the audit call we will talk through builds close to yours — what was in scope, what broke, what we would do differently — without naming a client who has not agreed to be named.
-The architecture, in detail. How the confidence threshold, refusal path and review queue are wired, and what happens when the model is unsure.
-References, once approval clears. When a client signs off, their name and their measurement method go on this page together. Not one without the other.
-A straight answer about your process. Including “do not automate this, fix the process first” or “the tool you already pay for does this”.
+Comparable deployments, discussed under NDA.
+On the audit call we will talk through builds close to yours — what was in scope, what broke, what we would do differently — without naming a client who has not agreed to be named.
+The architecture, in detail.
+How the confidence threshold, refusal path and review queue are wired, and what happens when the model is unsure.
+References, once approval clears.
+When a client signs off, their name and their measurement method go on this page together. Not one without the other.
+A straight answer about your process.
+Including “do not automate this, fix the process first” or “the tool you already pay for does this”.
 Start with one process
 Show us the job nobody in your team wants to do.
 Forty-five minutes, no charge, no deck. You will get a straight answer on whether it is worth automating — and if it isn't, you will get that answer too.
@@ -549,46 +656,415 @@ Book the audit
 See the portfolio
 See the six services
 
+## https://agenticaiautomation.co/portfolio
 
-========================================================================
-# Portfolio — https://agenticaiautomation.co/portfolio
-========================================================================
+Portfolio — Four Automation Builds, End to End | Agentic AI
+Skip to content
+A
+Agentic AI Automation
+RPA & automation agency — Faridabad
+Built on the WhatsApp Business API
+We turn your busiest, most manual workflow into
+one WhatsApp message.
+Booking, payments, queues, claims, follow-ups — built end to end and wired straight into the systems you already run on. No app to download. No new screen for your staff to learn.
+See it built for your business →
+Watch how it works
+4
+Sectors automated
+5
+Engineers on build
+9 yrs
+RPA & automation
+6
+Countries served
+🏥
+Khushi Diagnostic Centre
+online
+Hi! I'd like to book a blood test appointment.
+Sure — Dr. Mehta has a 4:30 PM slot today. ₹300, pay now to confirm ✅
+Paid ✅
+You're confirmed. We'll message your live turn — no need to wait at the clinic.
+YOUR LIVE QUEUE STATUS
+Token #7
+~22 min
+One message with a live link — not a stream of pings.
+0
+Apps patients need to install
+24/7
+Booking, reminders & payments running
+1
+Message to book, pay and track turn
+100%
+Of visits logged straight to your CRM
+Selected builds
+Four workflows we've designed, end to end
+Every build below runs on the same backbone — WhatsApp on the front end, automation underneath, nothing new for your team to learn.
+🏥 Khushi Diagnostic Centre
+📄 CA firm network
+💬 Lead qualification funnel
+🛡️ Insurance claims automation
+Healthcare — diagnostics & OPD
+Khushi Diagnostic Centre
+Multi-department diagnostic clinic running walk-in and appointment OPD
+6-step
+system from first message to repeat visit
+The waiting room was the bottleneck: patients arrived early with no idea of their turn, the front desk fielded the same "how long now" call all day, and empty no-show slots sat unfilled.
+The brief was to move the entire wait out of the building
+— patients know their exact turn, pay before they arrive, and never have to ask twice.
+💬
+Book & pay
+Slot booked, prep/fasting instructions sent automatically
+🔗
+One status link
+A single link, opened whenever the patient wants — no repeat pings
+⏰
+Reminders
+24h + 2h nudges, 1-tap reschedule, no-show recovery
+🧾
+Report delivery
+PDF report sent to patient, auto-copied to the referring doctor
+🏢
+TPA / corporate desk
+Cashless support, only for empanelled corporate health packages
+🗂️
+CRM + after-visit
+Every step logged; thank-you and annual re-test reminders sent
+Diagnostic centers don't process insurance claims the way hospitals do — this step is scoped to what actually applies: corporate/TPA cashless tie-ups for packages, not claim adjudication.
+The old way
+Patients sit in a packed lobby, no idea of their turn
+Reports called out or handed over the counter; referring doctor gets nothing
+No-show slots sit empty for the rest of the day
+Follow-ups depend on someone remembering to call
+With the system live
+Patients wait wherever they like — one link tells them when
+Report reaches the patient and the referring doctor at the same moment
+No-show slots trigger same-day re-engagement
+Every follow-up and revisit is scheduled by the system
+The other side of the counter
+What the receptionist and doctor actually see
+The patient view is only half the system. Front desk gets a live board of every token, wait time and status — with full manual override for walk-ins, emergencies and VIP priority. Nothing here is automation-only; a human can always step in and change it.
+Bump to front
+— emergency or elderly walk-in jumps the queue in one tap
+Manual check-in
+— patients without a smartphone are added by staff, still tracked in the same queue
+Doctor's report queue
+— radiologist approves before anything goes out to the patient
+Front desk — Live queue
+● Live
+#5
+Sharma, R.
+In room
+#6
+Verma, A.
+Waiting
+#7
+Iyer, P.
+Waiting
+Bump ↑
+#8
+Walk-in (manual)
+No app
+#9
+Khan, S.
+Waiting
+Built on
+WhatsApp Business API
+n8n orchestration
+Razorpay / UPI
+Clinic CRM
+Insurer eligibility check
+✓
+Waiting-room crowding cut — patients arrive at their turn, not before it
+✓
+Front desk freed from repeat status & insurance calls
+✓
+No-show slots recovered the same day instead of sitting empty
+300+/day
+Designed patient-load capacity per branch, sized to your peak morning rush
+Manual override
+Every automated step can be paused or overridden by staff at any time
+No-app fallback
+Patients without a smartphone are checked in manually, same queue
+Fallback SOP
+If WhatsApp or the system has downtime, front desk switches to a documented manual process — no patient goes untracked
+Financial compliance
+CA firm network — document automation
+Chartered accountancy firms handling repeat compliance filings
+3-step
+pipeline from raw document to filing
+Staff were retyping the same numbers from client PDFs and Excel sheets into filing systems, every cycle.
+The goal was to remove the retyping entirely
+— without asking clients to change how they send documents.
+📥
+Intake, as-is
+PDFs, scans and Excel — no new format required
+🔍
+Extract & validate
+Fields pulled, cross-checked, mismatches flagged
+✅
+Filing-ready
+Verified data queued for staff sign-off, then filed
+Built on
+PDF/Excel extraction
+Low-code RPA
+Human review checkpoint
+✓
+Manual re-entry removed from a repeat monthly task
+✓
+Mismatches surfaced before filing, not after
+✓
+Zero change required to how clients submit documents
+Sales & lead qualification
+WhatsApp lead funnel
+B2B service business fielding inbound enquiries on WhatsApp
+3-step
+from inbound message to scored lead
+Every inbound message — tyre-kickers and serious buyers alike — landed straight in the founder's personal chat.
+The ask was a filter
+: qualify first, only surface the leads worth a conversation.
+📩
+First contact
+Inbound message triggers an in-chat qualifying form
+🎯
+Score & route
+Qualified leads go straight to the founder
+🗂️
+CRM sync
+Lead, score and conversation logged automatically
+Built on
+WhatsApp Business API
+n8n scoring logic
+CRM auto-sync
+✓
+Founder's personal chat protected from unqualified traffic
+✓
+Every lead scored the same way, every time
+✓
+Pipeline visible without anyone manually logging it
+Insurance operations
+Settlement document automation
+Insurance settlement processing for claims-heavy accounts
+3-step
+from raw claim to settlement-ready data
+Settlement teams were reading every claim document by hand to pull the numbers that decide payout.
+The task was to get structured, checkable data
+out of unstructured paperwork fast enough that the team could focus on judgment, not typing.
+📎
+Capture
+Claim PDFs and scans pulled in as they arrive
+🔎
+Extract
+Key figures pulled out, ambiguous fields flagged
+📤
+Handoff
+Clean data lands directly in the settlement system
+Built on
+PDF/Excel extraction
+Regex-based parsing
+Confidence flagging
+✓
+Manual reading time cut on every claim document
+✓
+Ambiguous fields flagged, never silently guessed
+✓
+Analysts spend time on judgment, not transcription
+Why teams pick us
+Built for people who don't have time to learn new software
+💬
+Runs where your patients already are
+WhatsApp — no app to install, no login to forget, no training needed on either side.
+🔌
+Wired into what you already use
+Your CRM, your payment gateway, your existing records — we connect to them, not replace them.
+🛠️
+9 years building this exact thing
+RPA and WhatsApp automation, not a general dev shop learning on your project.
+🌍
+Built for scale, from day one
+Same systems serving clients across India, UK, UAE, Singapore, Saudi Arabia and the US.
+Before you ask
+The questions every prospect asks us first
+Won't patients get flooded with WhatsApp pings?
+No — that's a deliberate design choice, not a hope. Patients get one message with a link to a live status page they check on their own time. The system doesn't push repeat updates; it answers when asked.
+What CRM does this plug into?
+Whatever you already run — Zoho, a custom system, anything with an API or webhook. We connect to your CRM, we don't ask you to replace it.
+How much patient volume can it actually handle?
+Sized to your branch's peak load before we build — typically 300+ patients/day per branch, with capacity planned around your real morning-rush numbers, not a generic estimate.
+What about emergencies, VIPs, or elderly patients without a smartphone?
+Front desk can bump any token to the front in one tap, and check in patients manually — they're still tracked in the same queue, no app required on their end.
+What if the system doesn't work properly?
+Every automated step has a manual override, and there's a documented fallback SOP your staff can switch to instantly if WhatsApp or the system has downtime. No patient is ever left untracked.
+Does insurance actually work for a diagnostic center?
+Not the way it works for a hospital. We scope it correctly: cashless support for corporate/TPA-empanelled health packages, not full claims adjudication — because that's what a diagnostics workflow actually needs.
+Show your patients — and your board — what this looks like live.
+We'll map your exact workflow, the way we mapped Khushi Diagnostic Centre's, and show you the WhatsApp flow before you commit to anything.
+Book a walkthrough
+WhatsApp +91 79828 81739
+Contact@agenticAiAutomation.co
+calendly.com/agenticaiautomation
 
-Portfolio — four automation builds, end to end
-We turn your busiest, most manual workflow into one WhatsApp message.
-Booking, payments, queues, claims, follow-ups — built end to end and wired straight into the systems you already run on. No app to download, no new screen for staff to learn.
-Every build below runs on the same backbone — WhatsApp on the front end, automation underneath.
+## https://agenticaiautomation.co/industries
 
-Kaushik Diagnostics — healthcare, diagnostics and OPD
-A multi-department diagnostic clinic running walk-in and appointment OPD. The waiting room was the bottleneck: patients arrived early with no idea of their turn, the front desk fielded the same "how long now" call all day, and empty no-show slots sat unfilled. The brief was to move the entire wait out of the building.
-Six steps: book and pay (slot booked, prep/fasting instructions sent automatically) → one status link, opened when the patient wants, with no repeat pings → reminders at 24h and 2h with one-tap reschedule and no-show recovery → report delivery to the patient, auto-copied to the referring doctor → TPA / corporate desk for cashless support on empanelled corporate health packages → CRM logging plus thank-you and annual re-test reminders.
-Diagnostic centers do not process insurance claims the way hospitals do, so that step is scoped to corporate/TPA cashless tie-ups for packages, not claim adjudication.
-Staff side: front desk gets a live board of every token, wait time and status, with manual override — bump an emergency or elderly walk-in to the front in one tap, check in patients without a smartphone manually into the same queue, and a doctor's report queue where the radiologist approves before anything reaches the patient.
-Built on: WhatsApp Business API, n8n orchestration, Razorpay / UPI, clinic CRM, insurer eligibility check.
-Designed capacity 300+ patients/day per branch, sized to the branch's real peak morning rush. Every automated step can be paused or overridden by staff. If WhatsApp or the system has downtime, the front desk switches to a documented fallback SOP.
+AI Automation for Healthcare, Legal, Logistics & More
+Skip to content
+Where this lands
+Six sectors, and the one process we would start with in each.
+Automation goes wrong when it is bought as a category rather than aimed at a process. These are the processes we would open with in each sector, and the service that delivers them. If your worst process is not on this list, it is still worth forty-five minutes.
+Healthcare & clinics
+The pain
+No-shows, and intake forms eating the front desk's morning.
+Where we start
+Appointment reminders and pre-consultation intake on WhatsApp.
+Service
+WhatsApp AI Automation
+An AJMC randomised trial across 54,066 appointments found two reminders beat one — 4.4% no-shows against 5.3–5.8%. It is a small margin, and it is the kind of number worth measuring on your own data rather than taking from a brochure.
+E-commerce & D2C
+The pain
+Slow replies, and an endless stream of “where is my order”.
+Where we start
+Enquiry qualification and order-status answering.
+Service
+WhatsApp AI Automation
+Harvard Business Review's study of B2B response times put the average first response at 42 hours, with 23% of companies never responding at all. Overnight enquiries are where most of that is lost.
+Law firms
+The pain
+Associates spending their week on first-pass document review.
+Where we start
+Document intake, classification and clause extraction.
+Service
+Document Processing
+Extraction runs with a per-field confidence score and a review queue underneath it. Anything the model is unsure about goes to a person rather than into the file.
+Manufacturing
+The pain
+Manual three-way purchase-order matching.
+Where we start
+Purchase order and goods-receipt matching in UiPath or Power Automate.
+Service
+UiPath & RPA
+Stable, rule-bound and high-volume — the conditions under which RPA actually holds up. If the process changes monthly we will tell you not to automate it.
+Logistics
+The pain
+Paper proof-of-delivery re-keyed from photographs.
+Where we start
+POD capture and exception handling.
+Service
+Document Processing
+The exception path matters more than the happy path here. Every build ships with an exception queue and a runbook naming the failure modes.
+Professional services
+The pain
+Unbilled time, and a pipeline that goes stale.
+Where we start
+Timesheet chasing, proposal assembly and CRM hygiene in n8n.
+Service
+n8n Workflow Builds
+Self-hosted on your own infrastructure and versioned in your repository, so the bill does not climb with volume.
+Start with one process
+Show us the job nobody in your team wants to do.
+Forty-five minutes, no charge, no deck. You will get a straight answer on whether it is worth automating — and if it isn't, you will get that answer too.
+WhatsApp +91 79828 81739
+Book the audit
+See the six services
 
-CA firm network — financial compliance document automation
-Chartered accountancy firms handling repeat compliance filings. Staff were retyping the same numbers from client PDFs and Excel sheets into filing systems every cycle. The goal was to remove the retyping entirely without asking clients to change how they send documents.
-Three steps: intake as-is (PDFs, scans and Excel, no new format required) → extract and validate, with fields cross-checked and mismatches flagged → filing-ready data queued for staff sign-off, then filed.
-Built on: PDF/Excel extraction, low-code RPA, a human review checkpoint.
+## https://agenticaiautomation.co/about
 
-WhatsApp lead funnel — sales and lead qualification
-A B2B service business fielding inbound enquiries on WhatsApp. Every message, tyre-kickers and serious buyers alike, landed in the founder's personal chat. The ask was a filter.
-Three steps: first contact triggers an in-chat qualifying form → score and route, with qualified leads going straight to the founder → CRM sync logging the lead, score and conversation.
-Built on: WhatsApp Business API, n8n scoring logic, CRM auto-sync.
+About Us | RPA & AI Automation Consultants, Faridabad
+Skip to content
+Who you are hiring
+A small senior team in Faridabad. No branches, no bench.
+Agentic AI Automation is an automation studio in Faridabad, Haryana. One office. The people on the audit call are the people who do the work, which is the main reason we take a limited number of engagements at a time.
+Eleven years in enterprise IT. Nine of them on RPA.
+Banking, healthcare and logistics — across India, the UK and the Middle East. UiPath, Power Automate, n8n, and the AI model layer above them.
+Most of those nine years went on the unglamorous half of automation:
+keeping bots alive after the consultants left.
+That is the experience the whole studio is built around.
+Markets served
+India
+United Kingdom
+United States
+UAE
+Singapore
+Saudi Arabia
+What we commit to, in writing.
+01
+Fixed price and a date
+, in writing, before work starts.
+02
+Code in your repository
+, your cloud, your credentials — from day one, not at handover.
+03
+The
+WhatsApp number and Meta Business Manager stay in your name
+.
+04
+Your own
+AI API key and bill
+— no token reselling, no margin taken.
+05
+Self-hosted n8n
+, with no per-task metering from us.
+06
+Thirty days of defect fixing
+included; support optional, never a dependency.
+07
+A
+confidence threshold, refusal path and review queue
+on every agent.
+08
+The
+measurement method agreed at scoping
+, not argued about afterwards.
+How we work
+Four steps, and one of them is us saying no.
+1
+Audit
+Forty-five minutes, free, on one process. A straight answer on whether automating it is worth doing — including when the answer is no.
+no charge
+2
+Scope and fixed price
+One process, one price, one date. Written down before any work starts.
+in writing
+3
+Build in the open
+Repository access from day one and a working demo every week. Not a status deck.
+weekly demo
+4
+Handover and exit
+Documentation and a runbook as standard deliverables, with 30 days of defect fixing included. Ongoing support is optional by design.
+exit documented
+We will tell you what not to automate.
+We turn work down when maintenance would cost more than the saving. A process that changes every month, or one with no written rules and no history of past decisions, is not a good automation candidate — and saying so on the call is cheaper for both of us than discovering it in month three.
+There are also
+no published case studies on this site
+, deliberately. A case study should name the client, state how the result was measured, and carry written approval before it goes online. Ours are in that process.
+The full policy is here.
+Start with one process
+Show us the job nobody in your team wants to do.
+Forty-five minutes, no charge, no deck. You will get a straight answer on whether it is worth automating — and if it isn't, you will get that answer too.
+WhatsApp +91 79828 81739
+Book the audit
+See the six services
 
-Settlement document automation — insurance operations
-Insurance settlement processing for claims-heavy accounts. Settlement teams were reading every claim document by hand to pull the numbers that decide payout. The task was structured, checkable data out of unstructured paperwork.
-Three steps: capture claim PDFs and scans as they arrive → extract key figures, flagging ambiguous fields → hand off clean data directly into the settlement system.
-Built on: PDF/Excel extraction, regex-based parsing, confidence flagging. Ambiguous fields are flagged, never silently guessed.
+## https://agenticaiautomation.co/blog
 
-These are described as designed and scoped builds. Case studies with client-approved, signed-off outcome numbers are published only once the client approves them — see https://agenticaiautomation.co/case-studies for that standard.
+Automation Blog - n8n, UiPath, WhatsApp API | Agentic AI
+Skip to content
+Blog
+Written from deployments, not documentation
+Workflow teardowns, migration post-mortems and what the vendor documentation leaves out. Every article carries a production story from the person who built the thing.
+Nothing published yet
+Articles here clear the same gate as everything else on this site: a named author, a real production story with numbers, FAQs sourced from questions people actually asked, and a scoring threshold that has to be met before anything goes live. That is slower than publishing weekly filler, and it is the point.
+In the meantime the detail is on
+the services page
+, the
+industry guide
+names what to automate first in your sector, and
+the audit call
+gets you a written scope faster than any article would.
 
-========================================================================
-# Contact — https://agenticaiautomation.co/contact
-========================================================================
+## https://agenticaiautomation.co/contact
 
-Contact
+Contact & Free 45-Minute Automation Audit | Book Now
+Skip to content
 Book the audit
 Show us the job nobody in your team wants to do.
 Forty-five minutes, no charge, no deck. We map how the process really works, not how the process document says it works, and you leave with a straight recommendation — including the times that recommendation is “don't automate this”.
@@ -602,16 +1078,22 @@ Book directly
 Pick a slot
 Choose a 45-minute audit slot on the calendar without emailing first.
 What the audit actually involves.
-One process, the one that hurts most. Not a tour of your whole operation — we go deep on a single workflow.
-We map how it really works. With the people currently doing it, not from the process document.
-A straight recommendation. Worth automating or not, what it would cost, and how long it would take.
-Written scope if you want to proceed. One process, one price, one date, before any work starts.
+One process, the one that hurts most.
+Not a tour of your whole operation — we go deep on a single workflow.
+We map how it really works.
+With the people currently doing it, not from the process document.
+A straight recommendation.
+Worth automating or not, what it would cost, and how long it would take.
+Written scope if you want to proceed.
+One process, one price, one date, before any work starts.
 Where we are
 Agentic AI Automation
 Faridabad, Haryana, India
 One office. No branches.
-Phone and WhatsApp: +91 79828 81739
-Email: Contact@agenticAiAutomation.co
+Phone and WhatsApp:
++91 79828 81739
+Email:
+Contact@agenticAiAutomation.co
 Serving India, the United Kingdom, the United States, the UAE, Singapore and Saudi Arabia.
 Working hours
 Monday to Saturday, 10:00 to 19:00 IST. For UK, UAE and Singapore clients we hold a fixed overlap window agreed at kickoff. US Pacific is handled by early-morning IST calls.
@@ -624,11 +1106,10 @@ WhatsApp +91 79828 81739
 Book the audit
 See the six services
 
+## https://agenticaiautomation.co/uk
 
-========================================================================
-# United Kingdom — https://agenticaiautomation.co/uk
-========================================================================
-
+AI Automation for UK Businesses | Agentic AI Automation
+Skip to content
 United Kingdom
 Automation for UK businesses, built by people who have worked your market.
 We are not a UK company and we will not pretend to be one. We are an automation studio in Faridabad, India, and nine of our eleven years were spent building and maintaining RPA for banks, hospitals, law firms and logistics operators across India, the UK and the Middle East. The UK half of that is why this page exists.
@@ -640,18 +1121,36 @@ Most of those years went on the unglamorous half: keeping bots alive after the c
 That is operating history, not a UK office. Everything is delivered remotely and the contracting entity is Indian.
 Delivered remotely. Working-hours overlap arranged for United Kingdom clients.
 Working-hours overlap, in real hours
-We work Monday to Saturday, 10:00–19:00 IST. Against a 09:00–17:00 UK day that is a 09:00–14:30 overlap during British Summer Time , and 09:00–13:30 in winter — so a UK morning always has live cover. Anything later is handled asynchronously, and the WhatsApp agent answers at any hour.
+We work Monday to Saturday, 10:00–19:00 IST. Against a 09:00–17:00 UK day that is a
+09:00–14:30 overlap during British Summer Time
+, and
+09:00–13:30 in winter
+— so a UK morning always has live cover. Anything later is handled asynchronously, and the WhatsApp agent answers at any hour.
 Compliance
 What your compliance team will ask, and the honest answer
-UK buyers run automation past legal before it goes near customer data. The relevant regime is the UK GDPR alongside the Data Protection Act 2018 , regulated by the ICO . The questions that follow are always the same three.
-01 Where is the data processed, and by whom? In your own cloud tenancy, under your own credentials. We do not host your data. Self-hosted n8n runs on your infrastructure, and the AI model calls use your own API key and your own bill — so the processor relationship is between you and the model provider, not routed through us.
-02 Who are the subprocessors? For the build itself, none that you have not chosen. The code lives in your repository from day one. That is deliberate, and it is the same answer we give every client regardless of market.
-03 What happens to the WhatsApp number? It stays in your name, in your Meta Business Manager, throughout. Nothing is stranded with us if you stop working with us.
+UK buyers run automation past legal before it goes near customer data. The relevant regime is the
+UK GDPR
+alongside the
+Data Protection Act 2018
+, regulated by the
+ICO
+. The questions that follow are always the same three.
+01
+Where is the data processed, and by whom?
+In your own cloud tenancy, under your own credentials. We do not host your data. Self-hosted n8n runs on your infrastructure, and the AI model calls use your own API key and your own bill — so the processor relationship is between you and the model provider, not routed through us.
+02
+Who are the subprocessors?
+For the build itself, none that you have not chosen. The code lives in your repository from day one. That is deliberate, and it is the same answer we give every client regardless of market.
+03
+What happens to the WhatsApp number?
+It stays in your name, in your Meta Business Manager, throughout. Nothing is stranded with us if you stop working with us.
 None of that is a claim to be UK GDPR compliant on your behalf — no vendor can make that claim for you. It is a description of how the work is structured, so your own assessment has something concrete to assess.
 Pricing
 The same published prices, wherever you are.
 We do not price by postcode. A United Kingdom client pays what an Indian client pays for the same scope.
-Service Price Timeline
+Service
+Price
+Timeline
 WhatsApp AI Automation
 ₹50,000 – ₹1.5L
 2–3 weeks
@@ -671,7 +1170,11 @@ RPA to AI Migration
 Quoted after audit
 6–12 weeks
 Scroll the table sideways to see timelines.
-Quoted and invoiced in Indian rupees ; your bank converts at the rate on the day. Model and messaging usage is billed to you directly by the provider, with no margin taken by us. Every engagement is one process, one price, one date, written down before work starts.
+Quoted and invoiced in
+Indian rupees
+; your bank converts at the rate on the day. Model and messaging usage is billed to you directly by the provider, with
+no margin taken
+by us. Every engagement is one process, one price, one date, written down before work starts.
 Straight answers
 What United Kingdom buyers ask first.
 Are you a UK company?
@@ -688,13 +1191,17 @@ Forty-five minutes, no charge, no deck. You will get a straight answer on whethe
 WhatsApp +91 79828 81739
 Book the audit
 See the six services
-Also serving United Arab Emirates · Singapore · India
+Also serving
+United Arab Emirates
+·
+Singapore
+·
+India
 
+## https://agenticaiautomation.co/uae
 
-========================================================================
-# United Arab Emirates — https://agenticaiautomation.co/uae
-========================================================================
-
+AI Automation for UAE Businesses | Agentic AI Automation
+Skip to content
 United Arab Emirates
 Automation for UAE businesses, from a team that has worked the Gulf.
 We are an automation studio in Faridabad, India. Nine of our eleven years were spent building and maintaining RPA across India, the UK and the Middle East — the Gulf half of that is real operating history, and it is why this page is not just the homepage with a flag on it.
@@ -706,18 +1213,38 @@ Gulf operations tend to run lean teams against high transaction volume — the e
 That is operating history, not a UAE office. We have no local entity and we will not claim one.
 Delivered remotely. Working-hours overlap arranged for United Arab Emirates clients.
 Working-hours overlap, in real hours
-We work Monday to Saturday, 10:00–19:00 IST. Gulf Standard Time is 90 minutes behind, so that is 08:30–17:30 GST — effectively a full working-day overlap with a UAE office. Of the markets we serve, this is the easiest one to run live.
+We work Monday to Saturday, 10:00–19:00 IST. Gulf Standard Time is 90 minutes behind, so that is
+08:30–17:30 GST
+— effectively a
+full working-day overlap
+with a UAE office. Of the markets we serve, this is the easiest one to run live.
 Compliance
 What your compliance team will ask, and the honest answer
-The UAE's federal regime is Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data (the PDPL ). If you operate inside the DIFC or ADGM free zones, those have their own separate data protection regulations and your counsel will tell you which applies. The practical questions are the same either way.
-01 Where does the data physically sit? Wherever you choose. Everything runs in your own cloud tenancy under your own credentials, so the region is your decision, not ours. Self-hosted n8n runs on your infrastructure. If a build needs to stay in-region, it stays in-region.
-02 Does our data leave the country to reach your team? We access your systems to build and support them, and that access is scoped to the specific systems a workflow needs, with every action logged. We do not take copies of your data onto our own infrastructure.
-03 Whose AI provider account is used? Yours. Your own API key, your own bill, no margin taken by us. That keeps the model provider's terms a matter between you and them.
+The UAE's federal regime is
+Federal Decree-Law No. 45 of 2021
+on the Protection of Personal Data (the
+PDPL
+). If you operate inside the
+DIFC
+or
+ADGM
+free zones, those have their own separate data protection regulations and your counsel will tell you which applies. The practical questions are the same either way.
+01
+Where does the data physically sit?
+Wherever you choose. Everything runs in your own cloud tenancy under your own credentials, so the region is your decision, not ours. Self-hosted n8n runs on your infrastructure. If a build needs to stay in-region, it stays in-region.
+02
+Does our data leave the country to reach your team?
+We access your systems to build and support them, and that access is scoped to the specific systems a workflow needs, with every action logged. We do not take copies of your data onto our own infrastructure.
+03
+Whose AI provider account is used?
+Yours. Your own API key, your own bill, no margin taken by us. That keeps the model provider's terms a matter between you and them.
 This is a description of how the work is structured, not a claim to be PDPL compliant on your behalf. Residency and compliance questions are settled at scoping rather than discovered afterwards.
 Pricing
 The same published prices, wherever you are.
 We do not price by postcode. A United Arab Emirates client pays what an Indian client pays for the same scope.
-Service Price Timeline
+Service
+Price
+Timeline
 WhatsApp AI Automation
 ₹50,000 – ₹1.5L
 2–3 weeks
@@ -737,7 +1264,11 @@ RPA to AI Migration
 Quoted after audit
 6–12 weeks
 Scroll the table sideways to see timelines.
-Quoted and invoiced in Indian rupees ; your bank converts at the rate on the day. Model and messaging usage is billed to you directly by the provider, with no margin taken by us. Every engagement is one process, one price, one date, written down before work starts.
+Quoted and invoiced in
+Indian rupees
+; your bank converts at the rate on the day. Model and messaging usage is billed to you directly by the provider, with
+no margin taken
+by us. Every engagement is one process, one price, one date, written down before work starts.
 Straight answers
 What United Arab Emirates buyers ask first.
 Are you a UAE company?
@@ -754,13 +1285,17 @@ Forty-five minutes, no charge, no deck. You will get a straight answer on whethe
 WhatsApp +91 79828 81739
 Book the audit
 See the six services
-Also serving United Kingdom · Singapore · India
+Also serving
+United Kingdom
+·
+Singapore
+·
+India
 
+## https://agenticaiautomation.co/singapore
 
-========================================================================
-# Singapore — https://agenticaiautomation.co/singapore
-========================================================================
-
+AI Automation for Singapore Businesses | Agentic AI
+Skip to content
 Singapore
 Automation for Singapore businesses, with a real overlap and a straight answer on the PDPA.
 We are an automation studio in Faridabad, India, working with Singapore clients remotely. We will be straight with you about one thing up front: unlike the UK and the Gulf, Singapore is not part of our operating history. What we bring here is the same engineering discipline, a genuinely workable time overlap, and a clear position on the PDPA.
@@ -772,18 +1307,38 @@ What does carry across is the failure mode we were hired to fix for nine years: 
 No Singapore office, no local team, no local case studies.
 Delivered remotely. Working-hours overlap arranged for Singapore clients.
 Working-hours overlap, in real hours
-We work Monday to Saturday, 10:00–19:00 IST. Singapore is 2.5 hours ahead, so our day is 12:30–21:30 SGT . Against a 09:00–18:00 Singapore day that is a solid 12:30–18:00 afternoon overlap — your afternoon is our morning. Mornings in Singapore are handled asynchronously, and the WhatsApp agent answers at any hour.
+We work Monday to Saturday, 10:00–19:00 IST. Singapore is 2.5 hours ahead, so our day is
+12:30–21:30 SGT
+. Against a 09:00–18:00 Singapore day that is a solid
+12:30–18:00 afternoon overlap
+— your afternoon is our morning. Mornings in Singapore are handled asynchronously, and the WhatsApp agent answers at any hour.
 Compliance
 What your compliance team will ask, and the honest answer
-Singapore's regime is the Personal Data Protection Act 2012 ( PDPA ), overseen by the PDPC , built around consent, purpose limitation and reasonable security. If WhatsApp outreach is in scope, the Do Not Call provisions matter too and are worth raising before the build, not after.
-01 Who holds the data? You do. Everything runs in your own cloud tenancy under your own credentials, and self-hosted n8n runs on your infrastructure. We do not keep copies on ours.
-02 How is consent handled on WhatsApp? The number and the Meta Business Manager stay in your name, so the consent relationship is between you and your customer. We build the flow; the opt-in record is yours and stays yours.
-03 What about automated decisions that affect a customer? Every agent ships with a confidence threshold, a refusal path and a review queue. Anything the model is unsure about goes to a person rather than out to your customer. The scope of what an agent may state on its own is agreed with you in writing before launch.
+Singapore's regime is the
+Personal Data Protection Act 2012
+(
+PDPA
+), overseen by the
+PDPC
+, built around consent, purpose limitation and reasonable security. If WhatsApp outreach is in scope, the
+Do Not Call
+provisions matter too and are worth raising before the build, not after.
+01
+Who holds the data?
+You do. Everything runs in your own cloud tenancy under your own credentials, and self-hosted n8n runs on your infrastructure. We do not keep copies on ours.
+02
+How is consent handled on WhatsApp?
+The number and the Meta Business Manager stay in your name, so the consent relationship is between you and your customer. We build the flow; the opt-in record is yours and stays yours.
+03
+What about automated decisions that affect a customer?
+Every agent ships with a confidence threshold, a refusal path and a review queue. Anything the model is unsure about goes to a person rather than out to your customer. The scope of what an agent may state on its own is agreed with you in writing before launch.
 As everywhere else on this site: that is how the work is structured, not a claim to be PDPA compliant on your behalf.
 Pricing
 The same published prices, wherever you are.
 We do not price by postcode. A Singapore client pays what an Indian client pays for the same scope.
-Service Price Timeline
+Service
+Price
+Timeline
 WhatsApp AI Automation
 ₹50,000 – ₹1.5L
 2–3 weeks
@@ -803,7 +1358,11 @@ RPA to AI Migration
 Quoted after audit
 6–12 weeks
 Scroll the table sideways to see timelines.
-Quoted and invoiced in Indian rupees ; your bank converts at the rate on the day. Model and messaging usage is billed to you directly by the provider, with no margin taken by us. Every engagement is one process, one price, one date, written down before work starts.
+Quoted and invoiced in
+Indian rupees
+; your bank converts at the rate on the day. Model and messaging usage is billed to you directly by the provider, with
+no margin taken
+by us. Every engagement is one process, one price, one date, written down before work starts.
 Straight answers
 What Singapore buyers ask first.
 Do you have Singapore clients already?
@@ -820,4 +1379,699 @@ Forty-five minutes, no charge, no deck. You will get a straight answer on whethe
 WhatsApp +91 79828 81739
 Book the audit
 See the six services
-Also serving United Kingdom · United Arab Emirates · India
+Also serving
+United Kingdom
+·
+United Arab Emirates
+·
+India
+
+## https://agenticaiautomation.co/services/custom-erp-crm-development
+
+Custom ERP & CRM Development in Delhi NCR | From ₹35,000
+Skip to content
+Custom ERP & CRM
+Custom ERP and CRM software, from ₹35,000.
+Agentic AI Automation builds custom ERP and CRM software for manufacturers, warehouses and service businesses from Faridabad, Delhi NCR. Builds start at ₹35,000. Every project is T-shirt sized, written up as a scope blueprint and signed off by the owner before coding starts. The code is delivered to your own repository.
+WhatsApp +91 79828 81739
+Book the free sizing audit
+At a glance
+The facts, in one table.
+Price by size
+S from ₹35,000 · M from ₹80,000 · L from ₹1.3L · XL from ₹3L
+Size S delivery
+20 working days, once the owner's inputs are in
+Built for
+Manufacturers, warehouses, distributors and service firms with 10–500 staff
+Modules
+Orders, inventory, production, purchase and gate entry, billing, CRM, tasks, reports
+Integrations
+Your existing ERP, Tally, payment links, WhatsApp Business API, email, spreadsheets
+Stack
+Python, .NET, PostgreSQL, n8n, webhooks
+Ownership
+Source code in your repository; hosting on your account
+Clients so far
+20+ businesses served
+What a custom ERP covers
+A custom ERP covers only the modules your business actually runs, joined to one database so a sale updates stock, billing and reports at once.
+Built after learning how your business runs, not from a generic template
+Talks to the ERP and Tally you already use, and fills in their details for you
+Vendor payments and invoices tracked, with due dates and reminders
+Daily action items sent to each person on WhatsApp and email
+Reminders to the team so follow-ups and approvals do not slip
+Orders, stock, purchase and gate entry, production and job cards
+CRM: leads, follow-up dates and conversion by salesperson
+Live insights on your phone, anywhere, any time
+Custom or off-the-shelf: an honest answer
+Buy off-the-shelf if Tally, Zoho or ERPNext already fits 90% of how you work; build custom when your process is the advantage and the software keeps forcing workarounds.
+Off-the-shelf wins on price when your process is standard accounting and stock
+Custom wins when you run job-wise costing, unusual approvals or several entities
+Custom also wins when per-user licence fees grow faster than the business
+We say which one fits at the sizing audit, before any quote
+How every project runs
+Sized, written, signed, then built.
+No code is written until the owner has approved a written scope. That one rule removes most of what goes wrong in software projects.
+01
+T-shirt sizing audit
+A free 45-minute call where we size the process S, M, L or XL by counting its steps, systems, users and exceptions. The size sets the price band before anyone writes a line of code.
+02
+Strategy and scope blueprint
+A written document of your workflow as it is, what the software will do, what it will not do, the price and the delivery date.
+03
+Owner sign-off
+The business owner approves the blueprint line by line. Nothing is built that is not in it, which is how scope creep is removed rather than managed.
+04
+Build and handover
+We build exactly what was signed, demo it every week, and hand over the code in your own repository with 30 days of defect fixing.
+Pricing
+T-shirt sizes: S, M, L, XL.
+The size is set on the free audit and the price is fixed in the blueprint you sign.
+Size
+Typical scope
+Price
+Delivery
+S
+One module for one team, e.g. gate entry, job cards or a lead pipeline
+From ₹35,000
+20 working days
+M
+Two to three connected modules, e.g. orders + stock + billing
+From ₹80,000
+Fixed in the blueprint
+L
+A department-wide system with role-based logins and reports
+From ₹1,30,000
+Fixed in the blueprint
+XL
+Several departments or sites, integrations with Tally, payment gateways and WhatsApp
+From ₹3,00,000
+Fixed in the blueprint
+Size S delivery assumes the owner's inputs listed in the blueprint arrive on time. Hosting, WhatsApp and AI model usage are billed to your own accounts by the provider, with no margin taken by us. Monthly support is optional.
+Recent builds
+Named clients, named work.
+Part of the 20+ businesses we have built for.
+01
+Khushi Diagnostic Centre
+, Ahmedabad
+Custom software to run the diagnostic centre. Owner: Mr. Patel.
+02
+EuroNex Automotive, Quebec, Canada
+Garage booking system and inventory management, deployed on a VPS. Owner: Giriraj.
+Who you work with:
+Jai Bhagwan, Founder. 11 years in enterprise IT, 9 in RPA and AI automation; UiPath certified; formerly a UiPath Technical Architect.
+LinkedIn
+Who this is wrong for.
+Wrong for you if Tally or an off-the-shelf ERP already covers your process and the team is happy with it. Changing software that works costs more than it saves.
+Straight answers
+Questions buyers ask first.
+How much does custom ERP development cost in India?
+With us, custom ERP is priced by size: S from ₹35,000 for one module, M from ₹80,000, L from ₹1.3 lakh and XL from ₹3 lakh for multi-department systems. The size is set on a free audit and the price is fixed in a signed blueprint before coding starts. Hosting is billed to you directly.
+How long does it take to build a custom ERP?
+A size-S module takes 20 working days, once the owner has supplied the inputs the blueprint lists. Larger systems take longer, and their exact delivery date is written into the blueprint the owner signs. You see a working demo every week, so progress is visible, not just promised.
+Can a custom ERP work with Tally?
+Yes. Most of our ERP builds export invoices, purchases and ledgers to Tally, so your accountant keeps working in Tally while operations run in the new system. Whether the link is a scheduled export or a live sync is decided at sizing, based on your Tally version and volume.
+What is T-shirt sizing in software projects?
+T-shirt sizing grades a project S, M, L or XL by counting its steps, systems, users and exceptions. We size every process on a free 45-minute call. The size sets the price band, and the owner signs a written scope blueprint before any code is written, which removes surprises later.
+Who owns the code and the data?
+You do. The source code is committed to your own repository from the first day, the database runs on hosting in your name, and you keep every credential. If you stop working with us, the software keeps running and any developer can maintain it.
+Do we have to replace our current ERP or Tally?
+No. Most clients keep Tally or their existing ERP. We build the layer around it: it reads and fills in their data, tracks vendor payments and invoices, sends each person their daily action items on WhatsApp and email, and shows the owner live numbers on a phone, wherever they are.
+Related:
+WhatsApp ERP & automation suite
+·
+AI agents & RPA automation
+·
+All services and prices
+·
+Delhi NCR
+·
+Faridabad
+·
+Gurugram
+·
+Noida
+Start with one process
+Show us the job nobody in your team wants to do.
+A free 45-minute sizing audit. You leave with a size, a price band and a straight answer on whether it is worth building.
+WhatsApp +91 79828 81739
+Book the audit
+
+## https://agenticaiautomation.co/services/whatsapp-erp-automation-suite
+
+WhatsApp ERP, CRM & Business Automation | Agentic AI
+Skip to content
+WhatsApp ERP & CRM
+Run orders, follow-ups and payments from WhatsApp.
+A WhatsApp-integrated ERP connects your business software to the official WhatsApp Business API, so orders, follow-ups, stock alerts and payment reminders go out automatically from your own number. Agentic AI Automation builds these from Faridabad, Delhi NCR. Custom builds start at ₹35,000; WhatsApp agents run ₹50,000–₹1.5 lakh.
+WhatsApp +91 79828 81739
+Book the free sizing audit
+At a glance
+The facts, in one table.
+Starting price
+₹35,000 (custom build); WhatsApp AI agents ₹50,000–₹1.5L
+Channel
+Official WhatsApp Business API on your own number
+Automates
+Follow-ups, order capture, stock alerts, payment reminders, team updates
+Connects to
+Your ERP or CRM, Tally, Google Sheets, payment gateways
+Stack
+WhatsApp Business API, webhooks, n8n, Python, PostgreSQL
+Messaging cost
+Billed by Meta to you directly, no markup
+What the suite automates
+The suite turns the WhatsApp conversations your team already has into records in your ERP, and sends the routine messages nobody has time to send.
+Automated follow-ups on quotes and leads at the dates you set
+Order capture from chat into the ERP, with confirmation sent back
+Low-stock alerts to the purchase team, with the reorder quantity
+Payment reminders with a payment link, stopped when payment arrives
+Daily task and dispatch updates to staff and drivers
+Hand-off to a person, with the full chat, when the bot is unsure
+How it works, technically
+A WhatsApp message reaches our webhook, the workflow reads or writes your database, and the reply goes back through the WhatsApp Business API, usually within seconds.
+Your number is registered on the WhatsApp Business API in your own Meta Business Manager
+Webhooks pass each message to an n8n or Python workflow
+The workflow reads and writes your ERP's PostgreSQL database or API
+Messages outside the 24-hour reply window use Meta-approved templates
+Every message and status change is logged against the customer record
+How every project runs
+Sized, written, signed, then built.
+No code is written until the owner has approved a written scope. That one rule removes most of what goes wrong in software projects.
+01
+T-shirt sizing audit
+A free 45-minute call where we size the process S, M, L or XL by counting its steps, systems, users and exceptions. The size sets the price band before anyone writes a line of code.
+02
+Strategy and scope blueprint
+A written document of your workflow as it is, what the software will do, what it will not do, the price and the delivery date.
+03
+Owner sign-off
+The business owner approves the blueprint line by line. Nothing is built that is not in it, which is how scope creep is removed rather than managed.
+04
+Build and handover
+We build exactly what was signed, demo it every week, and hand over the code in your own repository with 30 days of defect fixing.
+Pricing
+T-shirt sizes: S, M, L, XL.
+The size is set on the free audit and the price is fixed in the blueprint you sign.
+Size
+Typical scope
+Price
+Delivery
+S
+One module for one team, e.g. gate entry, job cards or a lead pipeline
+From ₹35,000
+20 working days
+M
+Two to three connected modules, e.g. orders + stock + billing
+From ₹80,000
+Fixed in the blueprint
+L
+A department-wide system with role-based logins and reports
+From ₹1,30,000
+Fixed in the blueprint
+XL
+Several departments or sites, integrations with Tally, payment gateways and WhatsApp
+From ₹3,00,000
+Fixed in the blueprint
+Size S delivery assumes the owner's inputs listed in the blueprint arrive on time. Hosting, WhatsApp and AI model usage are billed to your own accounts by the provider, with no margin taken by us. Monthly support is optional.
+Recent builds
+Named clients, named work.
+Part of the 20+ businesses we have built for.
+01
+Haus Infra Engineering
+Online portfolio with auto-booking synced to the calendar. Owner: Himanshi.
+Who you work with:
+Jai Bhagwan, Founder. 11 years in enterprise IT, 9 in RPA and AI automation; UiPath certified; formerly a UiPath Technical Architect.
+LinkedIn
+Who this is wrong for.
+Wrong for you if you get only a handful of WhatsApp messages a day. A person with WhatsApp Business saved replies will be cheaper.
+Straight answers
+Questions buyers ask first.
+How does WhatsApp-integrated ERP automate inventory and payments?
+The ERP watches stock levels and invoice due dates. When stock falls below a set level, it messages the purchase team with the reorder quantity. When an invoice is due, it sends the customer a reminder with a payment link, and it stops reminding as soon as payment is recorded.
+Do I need the WhatsApp Business API or the normal app?
+Automation needs the WhatsApp Business API. The normal WhatsApp Business app allows saved replies but no reliable integration with an ERP. We set up the API on your own number inside your Meta Business Manager, so the number and its history stay yours.
+What does WhatsApp automation cost per month?
+Two parts. Meta charges per conversation or message by category, billed to your card directly. Hosting costs depend on volume and run on your account. We add no markup to either. Our build fee is one-time, and monthly support is optional.
+Can it send bulk promotional messages?
+Only to customers who opted in, using Meta-approved marketing templates. We do not build spam blasts to bought lists: they get numbers blocked and breach Meta's policy. The suite is built for transactional messages and follow-ups with people who already know you.
+Will it work with my existing CRM or Tally?
+Usually yes. If your CRM or ERP has an API, the workflow writes to it directly. Tally connects through exports or its XML interface. If you have no system yet, we build the ERP or CRM core first, from ₹35,000, and connect WhatsApp to it.
+Related:
+Custom ERP & CRM development
+·
+AI agents & RPA automation
+·
+All services and prices
+·
+Delhi NCR
+·
+Faridabad
+·
+Gurugram
+·
+Noida
+Start with one process
+Show us the job nobody in your team wants to do.
+A free 45-minute sizing audit. You leave with a size, a price band and a straight answer on whether it is worth building.
+WhatsApp +91 79828 81739
+Book the audit
+
+## https://agenticaiautomation.co/services/ai-agents-rpa-automation
+
+AI Agent Development, RPA & n8n Automation | Delhi NCR
+Skip to content
+AI agents, RPA & workflows
+AI agents, RPA and workflows, matched to the job.
+Agentic AI Automation builds custom AI agents with LangGraph and RAG, n8n workflows and UiPath RPA bots for back-office work. Published prices are ₹40,000–₹2 lakh for n8n workflows, ₹1.5–5 lakh for AI agents and ₹1–6 lakh for RPA. The team is in Faridabad, Delhi NCR, with nine years of RPA delivery.
+WhatsApp +91 79828 81739
+Book the free sizing audit
+At a glance
+The facts, in one table.
+n8n workflows
+₹40,000 – ₹2L, 1–3 weeks
+AI agents
+₹1.5L – ₹5L, 4–6 weeks
+UiPath & RPA
+₹1L – ₹6L, 3–8 weeks
+RPA to AI migration
+Quoted after audit, 6–12 weeks
+Stack
+LangGraph, Python, .NET, PostgreSQL, vector databases, RAG, n8n, UiPath
+Experience
+9 years of enterprise RPA; UiPath certified
+Which tool for which job
+Use n8n when the systems have APIs, a Python or LangGraph agent when the work needs judgement over documents or text, and RPA only when a system has no API at all.
+n8n: moving data between apps with APIs; cheapest and quickest to change
+LangGraph agents: multi-step reasoning, reading documents, deciding a next step
+RAG: answering from your own documents, with sources, instead of guessing
+UiPath RPA: legacy desktop software and portals with no API
+Most real builds combine two of these; the sizing audit decides which
+Guardrails we build into every agent
+Every agent we ship has a confidence threshold, a human review queue below it, and a log of every decision it made.
+Confidence thresholds, with low-confidence cases sent to a person
+Audit log of every input, decision and output
+An evaluation set you keep, to test any later change
+Model API keys on your account, so usage is billed to you at cost
+How every project runs
+Sized, written, signed, then built.
+No code is written until the owner has approved a written scope. That one rule removes most of what goes wrong in software projects.
+01
+T-shirt sizing audit
+A free 45-minute call where we size the process S, M, L or XL by counting its steps, systems, users and exceptions. The size sets the price band before anyone writes a line of code.
+02
+Strategy and scope blueprint
+A written document of your workflow as it is, what the software will do, what it will not do, the price and the delivery date.
+03
+Owner sign-off
+The business owner approves the blueprint line by line. Nothing is built that is not in it, which is how scope creep is removed rather than managed.
+04
+Build and handover
+We build exactly what was signed, demo it every week, and hand over the code in your own repository with 30 days of defect fixing.
+Recent builds
+Named clients, named work.
+Part of the 20+ businesses we have built for.
+01
+Lettstart Design
+Admin dashboard linked to an AI agent. Owner: Gagan.
+Who you work with:
+Jai Bhagwan, Founder. 11 years in enterprise IT, 9 in RPA and AI automation; UiPath certified; formerly a UiPath Technical Architect.
+LinkedIn
+Who this is wrong for.
+Wrong for you if the process changes every month. Automate a process once it is stable; until then, a checklist is the right tool.
+Straight answers
+Questions buyers ask first.
+n8n vs custom Python or LangGraph agents: which should I use?
+Use n8n when the job is moving data between apps that have APIs; it is cheaper and easier to change. Use Python or LangGraph agents when the work needs judgement, such as reading documents or choosing a next step. Many builds use both: n8n for plumbing, an agent for decisions.
+How much does AI agent development cost in India?
+Our published range is ₹1.5 lakh to ₹5 lakh for a custom AI agent, delivered in four to six weeks. Simpler n8n workflows start at ₹40,000. The model's usage cost is billed to your own account by the provider, at cost, so the price does not grow with a hidden markup.
+Is RPA still worth it now that AI agents exist?
+Yes, for one case: software with no API, such as older desktop applications and government portals. There, RPA is still the reliable option. Where an API exists, an API workflow or AI agent is cheaper to run and breaks less often when screens change.
+What is RAG and when does a business need it?
+RAG, retrieval-augmented generation, lets an AI answer from your own documents, such as price lists, SOPs or contracts, and cite where the answer came from. A business needs it when staff or customers keep asking questions whose answers already exist somewhere in your files.
+What happens when an AI agent makes a mistake?
+Each agent has a confidence threshold. Below it, the case goes to a person's review queue instead of being acted on. Every decision is logged, so a mistake can be traced and fixed, and after handover we fix defects free for 30 days.
+Related:
+Custom ERP & CRM development
+·
+WhatsApp ERP & automation suite
+·
+All services and prices
+·
+Delhi NCR
+·
+Faridabad
+·
+Gurugram
+·
+Noida
+Start with one process
+Show us the job nobody in your team wants to do.
+A free 45-minute sizing audit. You leave with a size, a price band and a straight answer on whether it is worth building.
+WhatsApp +91 79828 81739
+Book the audit
+
+## https://agenticaiautomation.co/delhi-ncr
+
+AI Automation Company in Delhi NCR | Custom ERP from ₹35k
+Skip to content
+Delhi NCR
+An automation company that is actually in Delhi NCR.
+Agentic AI Automation is an AI automation and custom software company based in Faridabad, Haryana, serving businesses across Delhi, Gurugram, Noida and Faridabad. It builds custom ERP and CRM from ₹35,000, WhatsApp automation and AI agents, with published prices, a signed scope before coding, and code delivered to the client.
+WhatsApp +91 79828 81739
+Book the free sizing audit
+At a glance
+The facts, in one table.
+Based in
+Faridabad, Haryana, inside Delhi NCR
+Serves
+Delhi, Gurugram, Noida, Faridabad, Ghaziabad and Greater Noida
+Starting price
+₹35,000 for custom software; all prices published
+Businesses served
+20+
+Experience
+11 years in enterprise IT, 9 in RPA and automation
+Hours
+Mon–Sat, 10:00–19:00 IST
+Where Delhi NCR businesses usually start
+The first project is almost always the job that is done by hand most often, and it differs by what the business does.
+Manufacturers (Okhla, Naraina, Wazirpur, Bawana): gate entry, job cards, stock
+Traders and distributors (Chandni Chowk, Karol Bagh, Sadar): orders and payment follow-ups on WhatsApp
+Clinics and diagnostic centres: WhatsApp booking and reminders
+CA and CS firms: client document collection and compliance reminders
+Offices in Connaught Place, Nehru Place and Gurugram: invoice and document processing
+Across the NCR
+Pick your city.
+01
+Faridabad
+Our home base. Engineering, auto-component and crane manufacturing.
+02
+Gurugram
+Udyog Vihar and Manesar suppliers, corporate back offices, real estate.
+03
+Noida
+Electronics and apparel exporters, IT services, coaching institutes.
+How every project runs
+Sized, written, signed, then built.
+No code is written until the owner has approved a written scope. That one rule removes most of what goes wrong in software projects.
+01
+T-shirt sizing audit
+A free 45-minute call where we size the process S, M, L or XL by counting its steps, systems, users and exceptions. The size sets the price band before anyone writes a line of code.
+02
+Strategy and scope blueprint
+A written document of your workflow as it is, what the software will do, what it will not do, the price and the delivery date.
+03
+Owner sign-off
+The business owner approves the blueprint line by line. Nothing is built that is not in it, which is how scope creep is removed rather than managed.
+04
+Build and handover
+We build exactly what was signed, demo it every week, and hand over the code in your own repository with 30 days of defect fixing.
+Before you shortlist anyone
+Seven checks for any automation company in Delhi NCR.
+Run these on every agency you are considering, including us. Each takes under a minute.
+01
+Is the price on the page?
+A range you can see before the call, not 'contact us for a quote'.
+02
+Where is the office, really?
+A Delhi page from a company headquartered in another state is a content page, not a local team.
+03
+Who owns the code?
+It should be in your repository from the first commit, not hosted on the agency's account.
+04
+Is the scope written before work starts?
+A signed document of what will and will not be built is what stops a ₹1 lakh project becoming ₹4 lakh.
+05
+Can you check their numbers?
+'200+ clients' and '4.9 stars from 87 reviews' mean nothing without names or a review platform link.
+06
+Who pays for WhatsApp and AI usage?
+Meta and model providers should bill you directly. A markup hidden in a monthly fee grows with every message.
+07
+What happens after handover?
+Defect fixing for a fixed period, and support that is optional, not a lock-in retainer.
+Recent builds
+Named clients, named work.
+Part of the 20+ businesses we have built for.
+01
+Khushi Diagnostic Centre
+, Ahmedabad
+Custom software to run the diagnostic centre. Owner: Mr. Patel.
+02
+EuroNex Automotive, Quebec, Canada
+Garage booking system and inventory management, deployed on a VPS. Owner: Giriraj.
+03
+Lettstart Design
+Admin dashboard linked to an AI agent. Owner: Gagan.
+04
+Haus Infra Engineering
+Online portfolio with auto-booking synced to the calendar. Owner: Himanshi.
+Who you work with:
+Jai Bhagwan, Founder. 11 years in enterprise IT, 9 in RPA and AI automation; UiPath certified; formerly a UiPath Technical Architect.
+LinkedIn
+Straight answers
+Questions buyers ask first.
+Which is the best AI automation company in Delhi NCR?
+The best one for you shows its prices, has a real NCR address, puts the scope in writing before work starts and gives you the code. Agentic AI Automation, in Faridabad, publishes prices from ₹35,000 and does all four. Run the same checks on anyone you shortlist, us included.
+How much does AI automation cost in Delhi?
+Our published prices: custom ERP or CRM from ₹35,000, n8n workflows ₹40,000–₹2 lakh, WhatsApp AI agents ₹50,000–₹1.5 lakh, custom AI agents ₹1.5–5 lakh and RPA ₹1–6 lakh. Delhi clients pay the same as everyone else, and the exact price is fixed in a signed blueprint.
+Is Agentic AI Automation based in Delhi?
+We are based in Faridabad, Haryana, which is part of Delhi NCR. We do not have a separate office in Delhi and will not claim one. Clients across Delhi, Gurugram and Noida work with us over calls, WhatsApp and in-person meetings when a site visit helps the scoping.
+Do you meet clients in person in Delhi NCR?
+Yes, when it helps. Seeing a shop floor or a godown for an hour often saves a week of guesswork in an ERP build, so we visit for scoping where the process is physical. Routine weekly demos run online, which keeps the project moving and the cost down.
+Related:
+Custom ERP & CRM development
+·
+WhatsApp ERP & automation suite
+·
+AI agents & RPA automation
+·
+All services and prices
+·
+Faridabad
+·
+Gurugram
+·
+Noida
+Start with one process
+Show us the job nobody in your team wants to do.
+A free 45-minute sizing audit. You leave with a size, a price band and a straight answer on whether it is worth building.
+WhatsApp +91 79828 81739
+Book the audit
+
+## https://agenticaiautomation.co/faridabad
+
+AI Automation & Custom ERP in Faridabad | Agentic AI
+Skip to content
+Faridabad
+Custom ERP and automation, built in Faridabad for Faridabad.
+Agentic AI Automation is a Faridabad-based company that builds custom ERP, CRM, WhatsApp automation and AI agents for manufacturers, traders and service firms across Faridabad's industrial sectors. Builds start at ₹35,000, the owner signs the scope before coding, and the code is delivered to the client.
+WhatsApp +91 79828 81739
+Book the free sizing audit
+At a glance
+The facts, in one table.
+Office
+Faridabad, Haryana
+Industrial areas served
+Sectors 24, 25, 58 and 59, IMT Faridabad, Mathura Road, NIT
+Typical clients
+Engineering, fabrication, auto-component and crane manufacturers; traders
+Starting price
+₹35,000
+Site visits
+Same-day, anywhere in Faridabad
+Built for how Faridabad factories work
+Most Faridabad manufacturers run on registers, Excel and Tally, and lose time where those three meet: the gate, the job card and the invoice.
+Gate entry and purchase orders matched to material received
+Job cards and production status by order, visible to the owner on a phone
+Dispatch and challan tracking, linked to billing
+Tally export, so accounts keep working the way they do now
+Our current flagship build is an ERP for a Faridabad crane manufacturer
+How every project runs
+Sized, written, signed, then built.
+No code is written until the owner has approved a written scope. That one rule removes most of what goes wrong in software projects.
+01
+T-shirt sizing audit
+A free 45-minute call where we size the process S, M, L or XL by counting its steps, systems, users and exceptions. The size sets the price band before anyone writes a line of code.
+02
+Strategy and scope blueprint
+A written document of your workflow as it is, what the software will do, what it will not do, the price and the delivery date.
+03
+Owner sign-off
+The business owner approves the blueprint line by line. Nothing is built that is not in it, which is how scope creep is removed rather than managed.
+04
+Build and handover
+We build exactly what was signed, demo it every week, and hand over the code in your own repository with 30 days of defect fixing.
+Who you work with:
+Jai Bhagwan, Founder. 11 years in enterprise IT, 9 in RPA and AI automation; UiPath certified; formerly a UiPath Technical Architect.
+LinkedIn
+Straight answers
+Questions buyers ask first.
+Is there an ERP developer in Faridabad?
+Yes. Agentic AI Automation builds custom ERP in Faridabad, starting at ₹35,000, and is currently building an ERP for a local crane manufacturer. Because the team is in Faridabad, the sizing visit to your factory or godown is a same-day trip, and weekly demos can be in person.
+What does a Faridabad manufacturer automate first?
+Usually gate entry and purchase orders, because that is where material, paperwork and Tally drift apart. Next come job cards, so the owner can see production status by order, and then dispatch and billing. We size each step on a free audit and start with the one costing most hours.
+Can you work with our existing Tally setup?
+Yes. The new system handles operations and exports invoices, purchases and ledgers to Tally, so your accountant does not change how they work. Whether it is a scheduled export or a live sync is decided at sizing, based on your Tally version and how many vouchers you post.
+Related:
+Custom ERP & CRM development
+·
+WhatsApp ERP & automation suite
+·
+AI agents & RPA automation
+·
+All services and prices
+·
+Delhi NCR
+·
+Gurugram
+·
+Noida
+Start with one process
+Show us the job nobody in your team wants to do.
+A free 45-minute sizing audit. You leave with a size, a price band and a straight answer on whether it is worth building.
+WhatsApp +91 79828 81739
+Book the audit
+
+## https://agenticaiautomation.co/gurgaon
+
+AI Automation Company in Gurugram (Gurgaon) | Agentic AI
+Skip to content
+Gurugram (Gurgaon)
+Automation for Gurugram's suppliers, back offices and sales teams.
+Agentic AI Automation builds AI agents, RPA, WhatsApp automation and custom ERP for Gurugram businesses, from auto-component suppliers in Udyog Vihar and IMT Manesar to corporate back offices and real-estate sales teams. The team is in Faridabad, Delhi NCR; prices are published and start at ₹35,000.
+WhatsApp +91 79828 81739
+Book the free sizing audit
+At a glance
+The facts, in one table.
+Areas served
+Udyog Vihar, IMT Manesar, Sector 18, Sector 37, Sohna Road, Golf Course Road
+Typical work
+Supplier POs and dispatch, back-office document processing, lead qualification
+Starting price
+₹35,000
+Team location
+Faridabad, Delhi NCR
+Where Gurugram businesses usually start
+Gurugram's mix is unusual: factory suppliers, large back offices and sales-led businesses, and each has a different first process to automate.
+Auto-component suppliers: PO, schedule and dispatch tracking against customer portals
+Back offices and shared services: invoice, claim and KYC processing with a review queue
+Real estate and brokers: WhatsApp lead qualification and site-visit booking
+Portals with no API: RPA bots, with nine years of UiPath delivery behind them
+How every project runs
+Sized, written, signed, then built.
+No code is written until the owner has approved a written scope. That one rule removes most of what goes wrong in software projects.
+01
+T-shirt sizing audit
+A free 45-minute call where we size the process S, M, L or XL by counting its steps, systems, users and exceptions. The size sets the price band before anyone writes a line of code.
+02
+Strategy and scope blueprint
+A written document of your workflow as it is, what the software will do, what it will not do, the price and the delivery date.
+03
+Owner sign-off
+The business owner approves the blueprint line by line. Nothing is built that is not in it, which is how scope creep is removed rather than managed.
+04
+Build and handover
+We build exactly what was signed, demo it every week, and hand over the code in your own repository with 30 days of defect fixing.
+Who you work with:
+Jai Bhagwan, Founder. 11 years in enterprise IT, 9 in RPA and AI automation; UiPath certified; formerly a UiPath Technical Architect.
+LinkedIn
+Straight answers
+Questions buyers ask first.
+Do you have an office in Gurugram?
+No. Our team is in Faridabad, which is part of Delhi NCR, and we work with Gurugram clients over calls, WhatsApp and site visits during scoping. We would rather say that plainly than list an address we do not have, which several Gurugram pages online do.
+Can you automate uploads to customer supplier portals?
+Often, yes. If the portal offers an API we use it; if not, an RPA bot logs in and uploads schedules, invoices or dispatch details the way a person would, with logs and alerts when the portal changes. Portal terms are checked at sizing before anything is built.
+How do real-estate teams use WhatsApp automation?
+The agent replies to every portal and ad enquiry within seconds, asks budget, location and timeline, and books site visits into the sales calendar. Serious buyers reach a salesperson with the full chat; the rest get follow-ups on a schedule, so no lead is left unanswered.
+Related:
+Custom ERP & CRM development
+·
+WhatsApp ERP & automation suite
+·
+AI agents & RPA automation
+·
+All services and prices
+·
+Delhi NCR
+·
+Faridabad
+·
+Noida
+Start with one process
+Show us the job nobody in your team wants to do.
+A free 45-minute sizing audit. You leave with a size, a price band and a straight answer on whether it is worth building.
+WhatsApp +91 79828 81739
+Book the audit
+
+## https://agenticaiautomation.co/noida
+
+AI Automation & Custom Software in Noida | Agentic AI
+Skip to content
+Noida
+Automation for Noida's exporters, factories and institutes.
+Agentic AI Automation builds custom ERP, WhatsApp automation and AI agents for businesses in Noida and Greater Noida, including electronics and apparel manufacturers, exporters and coaching institutes. The team is in Faridabad, Delhi NCR. Prices are published and custom builds start at ₹35,000.
+WhatsApp +91 79828 81739
+Book the free sizing audit
+At a glance
+The facts, in one table.
+Areas served
+Phase 1 and 2, Sectors 57, 58, 62 and 63, Greater Noida, Ecotech
+Typical work
+Order and inventory systems, export documents, enquiry handling
+Starting price
+₹35,000
+Team location
+Faridabad, Delhi NCR
+Where Noida businesses usually start
+Noida's first automation is usually either paperwork that repeats for every order, or enquiries that arrive faster than staff can answer.
+Apparel and electronics exporters: order, packing list and invoice documents generated together
+Manufacturers: inventory and production tracking by order and line
+Coaching institutes: WhatsApp enquiry replies, demo-class booking and fee reminders
+IT and services firms: invoice processing and timesheet-to-billing workflows
+How every project runs
+Sized, written, signed, then built.
+No code is written until the owner has approved a written scope. That one rule removes most of what goes wrong in software projects.
+01
+T-shirt sizing audit
+A free 45-minute call where we size the process S, M, L or XL by counting its steps, systems, users and exceptions. The size sets the price band before anyone writes a line of code.
+02
+Strategy and scope blueprint
+A written document of your workflow as it is, what the software will do, what it will not do, the price and the delivery date.
+03
+Owner sign-off
+The business owner approves the blueprint line by line. Nothing is built that is not in it, which is how scope creep is removed rather than managed.
+04
+Build and handover
+We build exactly what was signed, demo it every week, and hand over the code in your own repository with 30 days of defect fixing.
+Who you work with:
+Jai Bhagwan, Founder. 11 years in enterprise IT, 9 in RPA and AI automation; UiPath certified; formerly a UiPath Technical Architect.
+LinkedIn
+Straight answers
+Questions buyers ask first.
+Do you work with businesses in Greater Noida?
+Yes. We serve Noida and Greater Noida, including the Ecotech industrial areas, from our base in Faridabad. Scoping visits are arranged when the process is physical, such as a production line or warehouse, and the weekly build demos run online.
+Can you automate export documentation?
+Yes, for the documents that repeat for every order: invoices, packing lists and shipping instructions generated from one order record, so a change is made once. Filings on government portals are handled with RPA where the portal has no API, with a person approving before submission.
+How do coaching institutes use WhatsApp automation?
+The agent answers course, batch and fee questions instantly, books demo classes and sends fee-due reminders with a payment link. Counsellors get the students who are ready to enrol, with the full chat, instead of answering the same five questions all day.
+Related:
+Custom ERP & CRM development
+·
+WhatsApp ERP & automation suite
+·
+AI agents & RPA automation
+·
+All services and prices
+·
+Delhi NCR
+·
+Faridabad
+·
+Gurugram
+Start with one process
+Show us the job nobody in your team wants to do.
+A free 45-minute sizing audit. You leave with a size, a price band and a straight answer on whether it is worth building.
+WhatsApp +91 79828 81739
+Book the audit

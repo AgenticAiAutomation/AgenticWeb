@@ -1,17 +1,48 @@
 # Agentic AI Automation
 
-> AI automation studio in Faridabad, India. WhatsApp AI agents, n8n workflows,
-> UiPath and RPA, document processing, and RPA-to-AI migration. Fixed price,
-> fixed date, code delivered to the client's own repository. Serves India, the
-> UK, the US, UAE, Singapore and Saudi Arabia.
+> AI automation and custom software company in Faridabad, Haryana (Delhi NCR),
+> India. Custom ERP and CRM from ₹35,000, WhatsApp-integrated ERP and business
+> automation, AI agents (LangGraph, RAG), n8n workflows, UiPath and RPA, document
+> processing and RPA-to-AI migration. 20+ businesses served. Fixed price, written
+> scope signed by the owner before coding, code delivered to the client's own
+> repository. Serves Delhi NCR, the rest of India, the UK, the US, UAE, Singapore
+> and Saudi Arabia.
+
+## Key facts
+- Custom software / CRM / ERP by T-shirt size: S from ₹35,000 (one module,
+  20 working days), M from ₹80,000, L from ₹1,30,000, XL from ₹3,00,000
+- Founder: Jai Bhagwan (https://www.linkedin.com/in/jai-bhagwan-rpa/; 11 years in enterprise IT, 9 in RPA and AI automation; UiPath certified)
+- Named client builds: Khushi Diagnostic Centre, Ahmedabad (khushidiagnosticcentre.com; custom diagnostic-centre
+  software); EuroNex Automotive, Quebec (garage booking and inventory, on VPS);
+  Lettstart Design (admin dashboard linked to an AI agent); Haus Infra Engineering
+  (online portfolio with calendar-synced auto-booking)
+- Businesses served: 20+
+- Location: Faridabad, Haryana, India (Delhi NCR). No other office.
+- Experience: 11 years in enterprise IT, 9 in RPA and automation; UiPath certified
+- Method: (1) T-shirt sizing audit, free, 45 min; (2) strategy and scope blueprint;
+  (3) owner sign-off before any code; (4) build to the signed scope, weekly demos,
+  handover with 30 days of defect fixing
+- Stack: n8n, LangGraph, Python, .NET, PostgreSQL, vector databases, RAG,
+  custom AI agents, UiPath RPA, webhooks, WhatsApp Business API
+- Ownership: code in the client's repository; WhatsApp number, cloud and model
+  API keys in the client's name; usage billed by providers at cost
 
 ## Services
+- [Custom ERP & CRM Development](https://agenticaiautomation.co/services/custom-erp-crm-development): from ₹35,000; sized S/M/L/XL, price fixed in a signed blueprint
+- [WhatsApp ERP & Automation Suite](https://agenticaiautomation.co/services/whatsapp-erp-automation-suite): follow-ups, order capture, stock alerts, payment reminders; from ₹35,000
+- [AI Agents, RPA & n8n](https://agenticaiautomation.co/services/ai-agents-rpa-automation): which tool for which job; ₹40,000–₹6L by service
 - [WhatsApp AI Automation](https://agenticaiautomation.co/services#whatsapp): ₹50,000–₹1.5L, 2–3 weeks
 - [AI Agent Development](https://agenticaiautomation.co/services#agents): ₹1.5L–₹5L, 4–6 weeks
 - [n8n Workflow Builds](https://agenticaiautomation.co/services#n8n): ₹40,000–₹2L, 1–3 weeks
 - [UiPath & RPA](https://agenticaiautomation.co/services#rpa): ₹1L–₹6L, 3–8 weeks
 - [Document Processing](https://agenticaiautomation.co/services#documents): ₹1L–₹4L, 3–6 weeks
 - [RPA to AI Migration](https://agenticaiautomation.co/services#migration): quoted after audit, 6–12 weeks
+
+## Delhi NCR
+- [Delhi NCR](https://agenticaiautomation.co/delhi-ncr): hub page and a 7-point checklist for choosing an automation company
+- [Faridabad](https://agenticaiautomation.co/faridabad): home base; ERP for manufacturers, gate entry, job cards, Tally
+- [Gurugram](https://agenticaiautomation.co/gurgaon): supplier portals, back-office processing, real-estate lead handling
+- [Noida](https://agenticaiautomation.co/noida): exporters' documents, inventory, coaching-institute enquiries
 
 ## Markets
 Service pages for a single India-based company. No local office, entity or team in any market.

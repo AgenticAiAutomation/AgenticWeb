@@ -14,6 +14,7 @@ from flask import Flask, Response, abort, redirect, render_template, request
 
 import blog
 import content
+import landing
 
 app = Flask(__name__)
 # Blog Playbook: classes for TL;DR/callout blockquotes (blog.playbook_html).
@@ -36,7 +37,8 @@ SITE = {
     # The founder's name is not published on the site — main removed it from
     # the About page, titles and meta descriptions deliberately. Schema uses
     # the organisation as publisher rather than naming a Person.
-    "founder_name": "",
+    # Published from 2026-12-01 on the owner's instruction (was hidden).
+    "founder_name": landing.FOUNDER["name"],
     "brand": content.BRAND,
     "verification": content.VERIFICATION,
     "analytics": content.ANALYTICS,
@@ -68,6 +70,11 @@ REDIRECTS_301 = {
     # The blog lives at /blog (Flask). Was "/" while no blog existed.
     "/blog.html": "/blog",
     "/about.html": "/about",
+    # Dec 2026 landing pages: common spellings fold into one canonical URL.
+    "/gurugram": "/gurgaon",
+    "/delhi": "/delhi-ncr",
+    "/services/custom-erp": "/services/custom-erp-crm-development",
+    "/services/whatsapp-erp": "/services/whatsapp-erp-automation-suite",
 }
 
 
@@ -347,6 +354,67 @@ def market_singapore():
 
 
 # ---------------------------------------------------------------------------
+# Landing pages - landing.py (Dec 2026). Explicit routes for the same reason
+# as the market pages: no catch-all converter.
+# ---------------------------------------------------------------------------
+def _landing(slug):
+    p = landing.page(slug)
+    crumbs = [{"name": "Home", "url": "/"}]
+    if p["kind"] == "service":
+        crumbs.append({"name": "Services", "url": "/services"})
+    elif slug != "delhi-ncr":
+        crumbs.append({"name": "Delhi NCR", "url": "/delhi-ncr"})
+    crumbs.append({"name": p["kicker"]})
+    return render_template("landing.html", **ctx(
+        slug=slug, p=p, page=f"landing-{slug}",
+        title=p["title"], description=p["description"],
+        canonical=SITE["url"] + p["path"], crumbs=crumbs,
+        schema=landing.schema_graph(slug),
+        process=landing.PROCESS, sizes=landing.SIZES,
+        checklist=landing.CHECKLIST,
+        reviews=[r for r in landing.REVIEWS if r.get("service") == slug],
+        builds=[b for b in landing.CLIENT_BUILDS if slug in b["pages"]],
+        founder=landing.FOUNDER,
+        service_links=landing.SERVICE_LINKS, ncr_links=landing.NCR_LINKS,
+    ))
+
+
+@app.route("/services/custom-erp-crm-development")
+def svc_erp():
+    return _landing("custom-erp-crm-development")
+
+
+@app.route("/services/whatsapp-erp-automation-suite")
+def svc_whatsapp_erp():
+    return _landing("whatsapp-erp-automation-suite")
+
+
+@app.route("/services/ai-agents-rpa-automation")
+def svc_agents_rpa():
+    return _landing("ai-agents-rpa-automation")
+
+
+@app.route("/delhi-ncr")
+def ncr_hub():
+    return _landing("delhi-ncr")
+
+
+@app.route("/faridabad")
+def ncr_faridabad():
+    return _landing("faridabad")
+
+
+@app.route("/gurgaon")
+def ncr_gurgaon():
+    return _landing("gurgaon")
+
+
+@app.route("/noida")
+def ncr_noida():
+    return _landing("noida")
+
+
+# ---------------------------------------------------------------------------
 # SEO endpoints — spec 01 §3, §4
 # ---------------------------------------------------------------------------
 def _xml(body: str) -> Response:
@@ -382,9 +450,37 @@ def sitemap_index():
                 f"{body}\n</sitemapindex>")
 
 
+# Real lastmod. Stamping every URL with today's date on every request taught
+# Google to ignore the field; this uses the modification time of the file the
+# page is rendered from (git checkout only touches files that changed).
+_LASTMOD_SOURCES = {
+    "/": "templates/index.html", "/services": "templates/services.html",
+    "/case-studies": "templates/case-studies.html",
+    "/portfolio": "templates/portfolio.html",
+    "/industries": "templates/industries.html", "/about": "templates/about.html",
+    "/contact": "templates/contact.html", "/privacy": "templates/privacy.html",
+    "/terms": "templates/terms.html", "/uk": "templates/uk.html",
+    "/uae": "templates/uae.html", "/singapore": "templates/singapore.html",
+    "/llms.txt": "static/llms.txt", "/llms-full.txt": "static/llms-full.txt",
+}
+
+
+def _lastmod(path):
+    root = os.path.dirname(os.path.abspath(__file__))
+    src = _LASTMOD_SOURCES.get(path)
+    if src is None:
+        # Landing pages: newest of their content module and shared template.
+        files = ["landing.py", "templates/landing.html"]
+    else:
+        files = [src]
+    stamps = [os.path.getmtime(os.path.join(root, f)) for f in files
+              if os.path.exists(os.path.join(root, f))]
+    when = datetime.utcfromtimestamp(max(stamps)) if stamps else datetime.utcnow()
+    return when.strftime("%Y-%m-%d")
+
+
 @app.route("/sitemap-core.xml")
 def sitemap_core():
-    today = datetime.utcnow().strftime("%Y-%m-%d")
     base = SITE["url"]
     pages = [
         ("/",             "weekly",  "1.0"),
@@ -406,8 +502,13 @@ def sitemap_core():
         ("/llms.txt",      "weekly",  "0.5"),
         ("/llms-full.txt", "weekly",  "0.5"),
     ]
+    # Landing pages (landing.py): services first, then Delhi NCR.
+    for p in landing.PAGES.values():
+        pri = "0.9" if p["kind"] == "service" else "0.8"
+        pages.append((p["path"], "monthly", pri))
     body = "\n".join(
-        _url_entry(f"{base}{path}", today, freq, pri) for path, freq, pri in pages
+        _url_entry(f"{base}{path}", _lastmod(path), freq, pri)
+        for path, freq, pri in pages
     )
     return _xml('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

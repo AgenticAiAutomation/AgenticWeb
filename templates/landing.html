@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0908">
+
+  {# Shared template for landing.PAGES - service pages and Delhi NCR pages.
+     Copy and schema both come from landing.py; edit there, not here. #}
+  <title>{{ p.title }}</title>
+  <meta name="description" content="{{ p.description }}">
+  <link rel="canonical" href="{{ canonical }}">
+
+  <meta name="google-site-verification" content="{{ verification.google }}">
+  {% include 'partials/analytics.html' %}
+  <meta name="msvalidate.01" content="{{ verification.bing }}">
+  {% if p.kind == 'geo' %}
+  <meta name="geo.region" content="IN-HR">
+  <meta name="geo.placename" content="Faridabad">
+  {% endif %}
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Agentic AI Automation">
+  <meta property="og:title" content="{{ p.title }}">
+  <meta property="og:description" content="{{ p.description }}">
+  <meta property="og:url" content="{{ canonical }}">
+  <meta property="og:image" content="{{ url }}/static/images/og-default-v1.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Agentic AI Automation, Faridabad, Delhi NCR">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@AgenticAIGlobal">
+
+  <link rel="icon" href="/static/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/static/images/favicon.png" type="image/png" sizes="132x132">
+  <link rel="apple-touch-icon" href="/static/images/favicon.png">
+  <link rel="manifest" href="/static/assets/site.webmanifest">
+  <link rel="preload" href="/static/assets/fonts/archivo-wght-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/static/assets/fonts/plexsans-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/assets/css/tokens.css">
+  <link rel="stylesheet" href="/static/assets/css/base.css">
+  <link rel="stylesheet" href="/static/assets/css/components.css">
+
+  {% include 'schema/organization.html' %}
+  {% include 'schema/website.html' %}
+  <script type="application/ld+json">{{ schema|safe }}</script>
+</head>
+<body class="page-landing page-{{ slug }}">
+{% include 'partials/site_header.html' %}
+<main id="main">
+<div class="wrap">
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+      {% for c in crumbs %}
+      {% if c.url %}<li><a href="{{ c.url }}">{{ c.name }}</a> <span class="sep" aria-hidden="true">/</span></li>
+      {% else %}<li><span aria-current="page">{{ c.name }}</span></li>{% endif %}
+      {% endfor %}
+    </ol>
+  </nav>
+</div>
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker"><span class="pip"></span>{{ p.kicker }}</p>
+    <h1 class="display">{{ p.h1 }}</h1>
+    {# Answer-first block: the single paragraph an answer engine should quote. #}
+    <p class="stat-after answer">{{ p.answer }}</p>
+    <div class="hero-actions">
+      <a href="https://wa.me/{{ wa }}" class="btn btn-wa">WhatsApp +91 79828 81739</a>
+      <a href="{{ calendly }}" class="btn btn-line">Book the free sizing audit</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head rv">
+      <p class="kicker"><span class="pip"></span>At a glance</p>
+      <h2 class="display">The facts, in one table.</h2>
+    </div>
+    <div class="tbl-wrap">
+      <table class="cmp" style="min-width:520px">
+        <tbody>
+        {% for k, v in p.facts %}
+          <tr><th scope="row" class="dim">{{ k }}</th><td class="them">{{ v }}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+{% for s in p.sections %}
+<section{% if loop.index is even %} class="stat-band"{% endif %}>
+  <div class="wrap">
+    <div class="head rv">
+      <h2 class="display">{{ s.h2 }}</h2>
+      <p>{{ s.lead }}</p>
+    </div>
+    <ul class="inc">
+      {% for b in s.bullets %}
+      <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3,8.2 6.4,12 13,4.2"/></svg><span>{{ b }}</span></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+{% endfor %}
+
+{% if p.children %}
+<section>
+  <div class="wrap">
+    <div class="head rv">
+      <p class="kicker"><span class="pip"></span>Across the NCR</p>
+      <h2 class="display">Pick your city.</h2>
+    </div>
+    <div class="qlist rv">
+      {% for c in p.children %}
+      <div class="qrow"><span class="qn">{{ "%02d"|format(loop.index) }}</span><span class="q"><a href="{{ c.url }}">{{ c.label }}</a></span><span class="ans">{{ c.text }}</span></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="stat-band" id="process">
+  <div class="wrap">
+    <div class="head rv">
+      <p class="kicker"><span class="pip"></span>How every project runs</p>
+      <h2 class="display">Sized, written, signed, then built.</h2>
+      <p>No code is written until the owner has approved a written scope. That one rule removes most of what goes wrong in software projects.</p>
+    </div>
+    <ol class="qlist rv" style="list-style:none;padding:0;margin:0">
+      {% for step in process %}
+      <li class="qrow"><span class="qn">{{ "%02d"|format(loop.index) }}</span><span class="q">{{ step.name }}</span><span class="ans">{{ step.text }}</span></li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+{% if p.show_sizes %}
+<section id="pricing">
+  <div class="wrap">
+    <div class="head rv">
+      <p class="kicker"><span class="pip"></span>Pricing</p>
+      <h2 class="display">T-shirt sizes: S, M, L, XL.</h2>
+      <p>The size is set on the free audit and the price is fixed in the blueprint you sign.</p>
+    </div>
+    <div class="tbl-wrap">
+      <table class="cmp" style="min-width:560px">
+        <thead><tr><th scope="col">Size</th><th scope="col">Typical scope</th><th scope="col">Price</th><th scope="col">Delivery</th></tr></thead>
+        <tbody>
+        {% for z in sizes %}
+          <tr><td class="dim"><b>{{ z.size }}</b></td><td class="them">{{ z.scope }}</td><td class="them">{{ z.price }}</td><td class="them">{{ z.time }}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="price-note">Size S delivery assumes the owner's inputs listed in the blueprint arrive on time. Hosting, WhatsApp and AI model usage are billed to your own accounts by the provider, with no margin taken by us. Monthly support is optional.</p>
+  </div>
+</section>
+{% endif %}
+
+{% if p.checklist %}
+<section>
+  <div class="wrap">
+    <div class="head rv">
+      <p class="kicker"><span class="pip"></span>Before you shortlist anyone</p>
+      <h2 class="display">Seven checks for any automation company in Delhi NCR.</h2>
+      <p>Run these on every agency you are considering, including us. Each takes under a minute.</p>
+    </div>
+    <div class="qlist rv">
+      {% for q, a in checklist %}
+      <div class="qrow"><span class="qn">{{ "%02d"|format(loop.index) }}</span><span class="q">{{ q }}</span><span class="ans">{{ a }}</span></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if builds %}
+<section>
+  <div class="wrap">
+    <div class="head rv">
+      <p class="kicker"><span class="pip"></span>Recent builds</p>
+      <h2 class="display">Named clients, named work.</h2>
+      <p>Part of the 20+ businesses we have built for.</p>
+    </div>
+    <div class="qlist rv">
+      {% for b in builds %}
+      <div class="qrow"><span class="qn">{{ "%02d"|format(loop.index) }}</span><span class="q">{% if b.url %}<a href="{{ b.url }}" rel="noopener" target="_blank">{{ b.client }}</a>{% else %}{{ b.client }}{% endif %}{% if b.place %}, {{ b.place }}{% endif %}</span><span class="ans">{{ b.built }}. Owner: {{ b.owner }}.</span></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if reviews %}
+<section>
+  <div class="wrap">
+    <div class="head rv">
+      <p class="kicker"><span class="pip"></span>In their words</p>
+      <h2 class="display">What owners said, signed and named.</h2>
+    </div>
+    {% for r in reviews %}
+    <blockquote class="stat-after">“{{ r.text }}”<br><b>{{ r.author }}</b>, {{ r.role }}, {{ r.company }}</blockquote>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<section>
+  <div class="wrap">
+    <p class="price-note"><b>Who you work with:</b> {{ founder.name }}, {{ founder.job_title }}. {{ founder.about }} <a href="{{ founder.same_as[0] }}" rel="me noopener" target="_blank">LinkedIn</a></p>
+  </div>
+</section>
+
+{% if p.not_for %}
+<section>
+  <div class="wrap">
+    <p class="stat-after"><b>Who this is wrong for.</b> {{ p.not_for }}</p>
+  </div>
+</section>
+{% endif %}
+
+<section>
+  <div class="wrap">
+    <div class="head rv">
+      <p class="kicker"><span class="pip"></span>Straight answers</p>
+      <h2 class="display">Questions buyers ask first.</h2>
+    </div>
+    <div class="faq rv">
+      {% for f in p.faqs %}
+      <details{% if loop.first %} open{% endif %}>
+        <summary>{{ f.q }}</summary>
+        <p>{{ f.a }}</p>
+      </details>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="price-note">Related:
+      {% for l in service_links if l.url != p.path %}<a href="{{ l.url }}">{{ l.label }}</a> · {% endfor %}
+      <a href="/services">All services and prices</a> ·
+      {% for l in ncr_links if l.url != p.path %}<a href="{{ l.url }}">{{ l.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}
+    </p>
+  </div>
+</section>
+
+<div class="cta">
+  <div class="wrap">
+    <p class="kicker"><span class="pip"></span>Start with one process</p>
+    <h2 class="display">Show us the job nobody in your team wants to do.</h2>
+    <p>A free 45-minute sizing audit. You leave with a size, a price band and a straight answer on whether it is worth building.</p>
+    <div class="row">
+      <a href="https://wa.me/{{ wa }}" class="btn btn-dark">WhatsApp +91 79828 81739</a>
+      <a href="{{ calendly }}" class="btn btn-dark">Book the audit</a>
+    </div>
+  </div>
+</div>
+</main>
+{% include 'partials/site_footer.html' %}
+<script src="/static/assets/js/site.js" defer></script>
+</body>
+</html>
