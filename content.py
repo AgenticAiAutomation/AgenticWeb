@@ -146,6 +146,23 @@ SERVICES_NAV = [
         "url": "/services#migration",
         "blurb": "Moving the brittle parts of an existing RPA estate onto models, and "
                  "leaving the parts that work exactly where they are.",
+    },    # Dec 2026 - dedicated pages (landing.py).
+    {
+        "label": "Custom ERP & CRM",
+        "url": "/services/custom-erp-crm-development",
+        "blurb": "Custom ERP and CRM for manufacturers and service firms, from "
+                 "₹35,000. T-shirt sized, owner-approved scope.",
+    },
+    {
+        "label": "WhatsApp ERP suite",
+        "url": "/services/whatsapp-erp-automation-suite",
+        "blurb": "Follow-ups, orders, stock alerts and payment reminders on the "
+                 "official WhatsApp Business API.",
+    },
+    {
+        "label": "AI agents & RPA",
+        "url": "/services/ai-agents-rpa-automation",
+        "blurb": "LangGraph agents, RAG, n8n and UiPath, matched to the job.",
     },
 ]
 

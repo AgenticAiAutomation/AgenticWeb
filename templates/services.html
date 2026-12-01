@@ -440,6 +440,12 @@
 
 <section>
   <div class="wrap">
+    <p class="stat-after"><b>New:</b> <a href="/services/custom-erp-crm-development">Custom ERP &amp; CRM development, from ₹35,000</a> · <a href="/services/whatsapp-erp-automation-suite">WhatsApp ERP &amp; automation suite</a> · <a href="/services/ai-agents-rpa-automation">AI agents, RPA &amp; n8n: which tool for which job</a></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
       <article class="svc-detail rv" id="whatsapp">
         <h2 class="display">WhatsApp AI Automation</h2>
         <p class="lede">A WhatsApp number that answers, qualifies and books without a person reading every message first.</p>
@@ -559,14 +565,18 @@
 <section class="stat-band" id="pricing">
   <div class="wrap">
     <div class="head rv">
-      <p class="kicker"><span class="pip"></span>Pricing bands</p>
+      <p class="kicker"><span class="pip"></span>Pricing by size</p>
       <h2 class="display">What engagements actually cost.</h2>
-      <p>Published because you should not have to sit through a call to find out whether we are in your range.</p>
+      <p>Published because you should not have to sit through a call to find out whether we are in your range. The size of your process sets where the price starts.</p>
     </div>
-    <div class="price-grid rv">
-        <div class="price"><span>One focused process</span><b>₹50,000 – ₹1.5L</b><p>A single process, scoped narrow, quoted at a fixed price with a delivery date in writing before work starts.</p></div>
-        <div class="price"><span>Multi-process department build</span><b>₹2.5L – ₹8L</b><p>Several connected processes across one department. Typical delivery is four weeks per process, sequenced rather than run in parallel.</p></div>
-        <div class="price optional"><span>Ongoing support (optional)</span><b>₹15,000 – ₹40,000/month</b><p>Optional by design. Thirty days of defect fixing is already included in every build, and nothing we ship depends on a retainer to keep running.</p></div>
+    <div class="price-grid sizes rv">
+      {% for s in sizes %}
+      <div class="price">
+        <span>Size {{ s.size }}</span>
+        <b>{{ s.price }}</b>
+        <p>{{ s.scope }}. Delivery: {{ s.time[0]|lower }}{{ s.time[1:] }}.</p>
+      </div>
+      {% endfor %}
     </div>
     <p class="price-note">Typical delivery is four weeks. Model and messaging usage is billed to you directly by the provider, with <b>no margin taken</b> by us. Every engagement is quoted against one process, one price and one date, written down before work starts.</p>
   </div>
@@ -651,6 +661,9 @@
           <li><a href="/services#rpa">UiPath &amp; RPA</a></li>
           <li><a href="/services#documents">Document processing</a></li>
           <li><a href="/services#migration">RPA to AI migration</a></li>
+          <li><a href="/services/custom-erp-crm-development">Custom ERP &amp; CRM</a></li>
+          <li><a href="/services/whatsapp-erp-automation-suite">WhatsApp ERP suite</a></li>
+          <li><a href="/services/ai-agents-rpa-automation">AI agents &amp; RPA</a></li>
         </ul>
       </div>
       <div>
@@ -677,7 +690,7 @@
         <p class="fhours"><span>Working hours</span>Mon–Sat, 10:00–19:00 IST</p>
       </div>
     </div>
-    <p class="fmarkets">Serving <a href="/">India</a> · <a href="/uk">United Kingdom</a> · United States · <a href="/uae">UAE</a> · <a href="/singapore">Singapore</a> · Saudi Arabia</p>
+    <p class="fmarkets">Serving <a href="/">India</a> (<a href="/delhi-ncr">Delhi NCR</a>: <a href="/faridabad">Faridabad</a>, <a href="/gurgaon">Gurugram</a>, <a href="/noida">Noida</a>) · <a href="/uk">United Kingdom</a> · United States · <a href="/uae">UAE</a> · <a href="/singapore">Singapore</a> · Saudi Arabia</p>
     <div class="fbot">
       <address class="fnap">Agentic AI Automation &middot; Faridabad, Haryana, India &middot; +91 79828 81739</address>
       <span class="flegal"><a href="/privacy">Privacy</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/sitemap.xml">Sitemap</a></span>
