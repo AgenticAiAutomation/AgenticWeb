@@ -565,14 +565,18 @@
 <section class="stat-band" id="pricing">
   <div class="wrap">
     <div class="head rv">
-      <p class="kicker"><span class="pip"></span>Pricing bands</p>
+      <p class="kicker"><span class="pip"></span>Pricing by size</p>
       <h2 class="display">What engagements actually cost.</h2>
-      <p>Published because you should not have to sit through a call to find out whether we are in your range.</p>
+      <p>Published because you should not have to sit through a call to find out whether we are in your range. The size of your process sets where the price starts.</p>
     </div>
-    <div class="price-grid rv">
-        <div class="price"><span>One focused process</span><b>₹50,000 – ₹1.5L</b><p>A single process, scoped narrow, quoted at a fixed price with a delivery date in writing before work starts.</p></div>
-        <div class="price"><span>Multi-process department build</span><b>₹2.5L – ₹8L</b><p>Several connected processes across one department. Typical delivery is four weeks per process, sequenced rather than run in parallel.</p></div>
-        <div class="price optional"><span>Ongoing support (optional)</span><b>₹15,000 – ₹40,000/month</b><p>Optional by design. Thirty days of defect fixing is already included in every build, and nothing we ship depends on a retainer to keep running.</p></div>
+    <div class="price-grid sizes rv">
+      {% for s in sizes %}
+      <div class="price">
+        <span>Size {{ s.size }}</span>
+        <b>{{ s.price }}</b>
+        <p>{{ s.scope }}. Delivery: {{ s.time[0]|lower }}{{ s.time[1:] }}.</p>
+      </div>
+      {% endfor %}
     </div>
     <p class="price-note">Typical delivery is four weeks. Model and messaging usage is billed to you directly by the provider, with <b>no margin taken</b> by us. Every engagement is quoted against one process, one price and one date, written down before work starts.</p>
   </div>

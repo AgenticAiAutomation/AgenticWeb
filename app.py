@@ -145,6 +145,7 @@ def services():
         page="services",
         crumbs=[{"name": "Home", "url": "/"}, {"name": "Services"}],
         services=content.SERVICES,
+        sizes=landing.SIZES,
     ))
 
 

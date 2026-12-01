@@ -72,10 +72,11 @@ def test_no_reviews_means_no_review_schema():
 
 
 def test_homepage_shows_sizes_and_min_prices():
-    html = client.get("/").get_data(as_text=True)
-    for s in landing.SIZES:
-        assert s["price"] in html
-    assert "2.5L" not in html and "15,000" not in html
+    for path in ["/services", "/"]:
+        html = client.get(path).get_data(as_text=True)
+        for s in landing.SIZES:
+            assert s["price"] in html, path
+        assert "2.5L" not in html and "15,000" not in html, path
     offers = [o for b in _ld_blocks(html) for n in b.get("@graph", [b])
               for o in n.get("hasOfferCatalog", {}).get("itemListElement", [])]
     assert len(offers) == 3

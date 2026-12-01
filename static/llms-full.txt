@@ -567,18 +567,21 @@ Next step
 Free 45-min audit
 Wrong for you if
 you have fewer than five bots and they are working fine.
-Pricing bands
+Pricing by size
 What engagements actually cost.
-Published because you should not have to sit through a call to find out whether we are in your range.
-One focused process
-₹50,000 – ₹1.5L
-A single process, scoped narrow, quoted at a fixed price with a delivery date in writing before work starts.
-Multi-process department build
-₹2.5L – ₹8L
-Several connected processes across one department. Typical delivery is four weeks per process, sequenced rather than run in parallel.
-Ongoing support (optional)
-₹15,000 – ₹40,000/month
-Optional by design. Thirty days of defect fixing is already included in every build, and nothing we ship depends on a retainer to keep running.
+Published because you should not have to sit through a call to find out whether we are in your range. The size of your process sets where the price starts.
+Size S
+From ₹35,000
+One module for one team, e.g. gate entry, job cards or a lead pipeline. Delivery: 20 working days.
+Size M
+From ₹80,000
+Two to three connected modules, e.g. orders + stock + billing. Delivery: fixed in the blueprint.
+Size L
+From ₹1,30,000
+A department-wide system with role-based logins and reports. Delivery: fixed in the blueprint.
+Size XL
+From ₹3,00,000
+Several departments or sites, integrations with Tally, payment gateways and WhatsApp. Delivery: fixed in the blueprint.
 Typical delivery is four weeks. Model and messaging usage is billed to you directly by the provider, with
 no margin taken
 by us. Every engagement is quoted against one process, one price and one date, written down before work starts.
