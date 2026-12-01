@@ -75,9 +75,9 @@
         "@type": "OfferCatalog",
         "name": "Custom software and automation services",
         "itemListElement": [
-          {"@type": "Offer", "priceCurrency": "INR", "price": "35000", "itemOffered": {"@type": "Service", "name": "Custom ERP & CRM development", "url": "https://agenticaiautomation.co/services/custom-erp-crm-development"}},
-          {"@type": "Offer", "priceCurrency": "INR", "price": "35000", "itemOffered": {"@type": "Service", "name": "WhatsApp ERP & automation suite", "url": "https://agenticaiautomation.co/services/whatsapp-erp-automation-suite"}},
-          {"@type": "Offer", "priceCurrency": "INR", "price": "40000", "itemOffered": {"@type": "Service", "name": "AI agents, RPA & n8n automation", "url": "https://agenticaiautomation.co/services/ai-agents-rpa-automation"}}
+          {"@type": "Offer", "priceCurrency": "INR", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 35000, "priceCurrency": "INR"}, "itemOffered": {"@type": "Service", "name": "Custom ERP & CRM development", "url": "https://agenticaiautomation.co/services/custom-erp-crm-development"}},
+          {"@type": "Offer", "priceCurrency": "INR", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 35000, "priceCurrency": "INR"}, "itemOffered": {"@type": "Service", "name": "WhatsApp ERP & automation suite", "url": "https://agenticaiautomation.co/services/whatsapp-erp-automation-suite"}},
+          {"@type": "Offer", "priceCurrency": "INR", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 40000, "priceCurrency": "INR"}, "itemOffered": {"@type": "Service", "name": "AI agents, RPA & n8n automation", "url": "https://agenticaiautomation.co/services/ai-agents-rpa-automation"}}
         ]
       },
       "logo": "https://agenticaiautomation.co/static/images/og-default-v1.png",
@@ -707,24 +707,16 @@
     <div class="head rv">
       <p class="kicker"><span class="pip"></span>What it costs</p>
       <h2 class="display">Published, because you should not have to sit through a call to learn the range.</h2>
-      <p>Every engagement is quoted at a fixed price against a written scope. These are the bands almost everything lands inside.</p>
+      <p>Every engagement is quoted at a fixed price against a written scope. The size of your process sets where the price starts.</p>
     </div>
-    <div class="price-grid rv">
+    <div class="price-grid sizes rv">
+      {% for s in sizes %}
       <div class="price">
-        <span>One focused process</span>
-        <b>₹50,000 – ₹1.5L</b>
-        <p>A single workflow taken end to end. WhatsApp automation and most n8n builds sit here. Typically delivered in 1–3 weeks; a narrow single-process build can be 7–10 days.</p>
+        <span>Size {{ s.size }}</span>
+        <b>{{ s.price }}</b>
+        <p>{{ s.scope }}. Delivery: {{ s.time[0]|lower }}{{ s.time[1:] }}.</p>
       </div>
-      <div class="price">
-        <span>Multi-process department build</span>
-        <b>₹2.5L – ₹8L</b>
-        <p>Several connected processes across a function — document pipeline plus review queue plus system write-back, or a bot estate migration. Typically 4–12 weeks.</p>
-      </div>
-      <div class="price optional">
-        <span>Ongoing support · optional</span>
-        <b>₹15,000 – ₹40,000/mo</b>
-        <p>Monitoring, tuning and change requests. Genuinely optional — 30 days of defect fixing is already included, and the runbook is written so your team can take it on instead.</p>
-      </div>
+      {% endfor %}
     </div>
     <p class="price-note rv"><b>Typical delivery is four weeks.</b> Model and messaging usage is billed to you directly by the provider at their published rates — we take no margin on it, and we walk you through the real monthly figure on the audit call before you commit to anything.</p>
   </div>

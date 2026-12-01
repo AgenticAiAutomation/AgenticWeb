@@ -306,7 +306,11 @@ table.cmp tbody tr:hover td.ours{background:rgba(255,90,0,.1)}
 .price-note b{color:var(--paper)}
 @media (min-width:960px){
   .price-grid{grid-template-columns:repeat(3,1fr)}
+  .price-grid.sizes{grid-template-columns:repeat(2,1fr)}
   .price{padding:32px 28px}
+}
+@media (min-width:1200px){
+  .price-grid.sizes{grid-template-columns:repeat(4,1fr)}
 }
 
 /* ---- honesty block ---- */

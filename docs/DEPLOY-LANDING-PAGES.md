@@ -38,7 +38,7 @@ Changed (additive only):
 - `static/llms.txt`: new intro, Key facts block, new services, Delhi NCR section
 - `static/llms-full.txt`: regenerated (16k words, all 22 sitemap pages)
 
-Homepage: visible UI unchanged; only JSON-LD gained founder + hasOfferCatalog.
+Homepage: JSON-LD gained founder + hasOfferCatalog (minimum prices); the pricing section now shows the S/M/L/XL sizes from `landing.SIZES`.
 
 Not changed: every existing URL, title, H1 and schema block; robots.txt (already allows GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended).
 

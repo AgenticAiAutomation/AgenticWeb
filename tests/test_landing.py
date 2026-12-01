@@ -71,6 +71,17 @@ def test_no_reviews_means_no_review_schema():
             assert '"Review"' not in html and "AggregateRating" not in html
 
 
+def test_homepage_shows_sizes_and_min_prices():
+    html = client.get("/").get_data(as_text=True)
+    for s in landing.SIZES:
+        assert s["price"] in html
+    assert "2.5L" not in html and "15,000" not in html
+    offers = [o for b in _ld_blocks(html) for n in b.get("@graph", [b])
+              for o in n.get("hasOfferCatalog", {}).get("itemListElement", [])]
+    assert len(offers) == 3
+    assert all("price" not in o and o["priceSpecification"]["minPrice"] for o in offers)
+
+
 def test_existing_pages_still_render():
     for path in ["/", "/services", "/about", "/contact", "/industries", "/uk",
                  "/uae", "/singapore", "/case-studies", "/portfolio",
