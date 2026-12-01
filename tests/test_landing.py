@@ -53,6 +53,9 @@ def test_sitemap_lists_landing_pages_with_real_dates():
     for p in landing.PAGES.values():
         assert f"{site.SITE['url']}{p['path']}</loc>" in xml
     assert re.search(r"<lastmod>\d{4}-\d{2}-\d{2}</lastmod>", xml)
+    dates = dict(re.findall(r"<loc>(.*?)</loc>\s*<lastmod>(.*?)</lastmod>", xml))
+    for path in ["/about", "/contact", "/privacy", "/terms"]:
+        assert dates[site.SITE["url"] + path] == "2026-11-10", path
 
 
 def test_redirects_are_single_301s():

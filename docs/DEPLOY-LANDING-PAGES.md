@@ -30,7 +30,7 @@ New:
 - `tests/test_landing.py`: 8 tests (render, schema, FAQ length, SERP length, sitemap, redirects, no fake reviews, existing pages)
 
 Changed (additive only):
-- `app.py`: 7 routes, 4 redirects (`/gurugram`, `/delhi`, `/services/custom-erp`, `/services/whatsapp-erp`), sitemap uses real `lastmod` instead of today's date, new URLs in sitemap-core
+- `app.py`: 7 routes, 4 redirects (`/gurugram`, `/delhi`, `/services/custom-erp`, `/services/whatsapp-erp`), sitemap `lastmod` is a hand-kept date per page (`_LASTMOD` in `app.py`) instead of today's date, new URLs in sitemap-core
 - `content.py`: 3 entries appended to `SERVICES_NAV`
 - 13 templates (not the homepage): 3 footer service links + Delhi NCR city links in the "Serving" line
 - `templates/services.html`: one "New:" link strip above the six services

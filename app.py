@@ -450,33 +450,27 @@ def sitemap_index():
                 f"{body}\n</sitemapindex>")
 
 
-# Real lastmod. Stamping every URL with today's date on every request taught
-# Google to ignore the field; this uses the modification time of the file the
-# page is rendered from (git checkout only touches files that changed).
-_LASTMOD_SOURCES = {
-    "/": "templates/index.html", "/services": "templates/services.html",
-    "/case-studies": "templates/case-studies.html",
-    "/portfolio": "templates/portfolio.html",
-    "/industries": "templates/industries.html", "/about": "templates/about.html",
-    "/contact": "templates/contact.html", "/privacy": "templates/privacy.html",
-    "/terms": "templates/terms.html", "/uk": "templates/uk.html",
-    "/uae": "templates/uae.html", "/singapore": "templates/singapore.html",
-    "/llms.txt": "static/llms.txt", "/llms-full.txt": "static/llms-full.txt",
+# lastmod = the last real content change, not a footer or nav link edit. File
+# modification times can't tell those apart, and git pull resets them.
+# shortcut: dates are kept by hand; bump one when that page's content changes.
+_FOOTER_ONLY = "2026-11-10"
+_LASTMOD = {
+    "/about": _FOOTER_ONLY, "/contact": _FOOTER_ONLY, "/privacy": _FOOTER_ONLY,
+    "/terms": _FOOTER_ONLY, "/industries": _FOOTER_ONLY,
+    "/case-studies": _FOOTER_ONLY, "/uk": _FOOTER_ONLY, "/uae": _FOOTER_ONLY,
+    "/singapore": _FOOTER_ONLY,
 }
+# Everything else (home, services, portfolio, llms files, landing pages).
+_LASTMOD_DEFAULT = "2026-12-01"
 
 
 def _lastmod(path):
-    root = os.path.dirname(os.path.abspath(__file__))
-    src = _LASTMOD_SOURCES.get(path)
-    if src is None:
-        # Landing pages: newest of their content module and shared template.
-        files = ["landing.py", "templates/landing.html"]
-    else:
-        files = [src]
-    stamps = [os.path.getmtime(os.path.join(root, f)) for f in files
-              if os.path.exists(os.path.join(root, f))]
-    when = datetime.utcfromtimestamp(max(stamps)) if stamps else datetime.utcnow()
-    return when.strftime("%Y-%m-%d")
+    if path == "/blog":
+        # The index changes when an article is published or revised.
+        dates = [blog.iso_date(a, "updated_at") or blog.iso_date(a)
+                 for a in blog.all_articles()]
+        return max(dates + [_FOOTER_ONLY])
+    return _LASTMOD.get(path, _LASTMOD_DEFAULT)
 
 
 @app.route("/sitemap-core.xml")
