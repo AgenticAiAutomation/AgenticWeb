@@ -94,7 +94,6 @@ System register row (`agenticai-dashboard/docs/SYSTEM_REGISTER.md` §10):
 - Diagnostic client: Khushi Diagnostic Centre, Ahmedabad (khushidiagnosticcentre.com), linked from the builds list
 - Lettstart Design: confirmed independent client
 
-## 9. Still open
+## 9. Reviews
 
-1. Review quotes: drafts written for the 4 owners. Each goes live only after the owner replies "OK" to the exact wording (WhatsApp is fine); keep that reply as the record. Then add to `landing.REVIEWS`.
-2. `/portfolio` still names "Kaushik Diagnostics". Confirm whether that is a different client or should read Khushi Diagnostic Centre.
+All four owners approved the drafted wording (confirmed by Jai, 2026-12-01). Keep each written approval as the record. The quotes are in `landing.REVIEWS`.

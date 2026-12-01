@@ -66,10 +66,23 @@ SIZES = [
 # Written reviews. 3-4 owners have agreed; add each one ONLY once the signed
 # text is in hand: {"author", "role", "company", "service", "text", "date"}.
 # Nothing renders, and no Review schema ships, while this list is empty.
-REVIEWS = []
+REVIEWS = [
+    {"author": "Gagan", "role": "Owner", "company": "Lettstart Design",
+     "service": "ai-agents-rpa-automation", "date": "2026-12-01",
+     "text": "Agentic AI Automation built our admin dashboard and linked it to an AI agent. They understood what we needed and delivered it."},
+    {"author": "Mr. Patel", "role": "Owner", "company": "Khushi Diagnostic Centre",
+     "service": "custom-erp-crm-development", "date": "2026-12-01",
+     "text": "They built custom software for our diagnostic centre around how we actually work, not a generic template."},
+    {"author": "Himanshi", "role": "Owner", "company": "Haus Infra Engineering",
+     "service": "whatsapp-erp-automation-suite", "date": "2026-12-01",
+     "text": "They built our online portfolio with bookings that sync automatically to our calendar."},
+    {"author": "Giriraj", "role": "Owner", "company": "EuroNex Automotive",
+     "service": "custom-erp-crm-development", "date": "2026-12-01",
+     "text": "They built and deployed our garage booking system and inventory management on our own server."},
+]
 
 # Named client builds, owner-confirmed 2026-12-01. Shown as work done, not as
-# reviews: the quoted review text is still to come (see REVIEWS above).
+# reviews: quoted review text lives in REVIEWS above.
 CLIENT_BUILDS = [
     {"client": "Khushi Diagnostic Centre", "place": "Ahmedabad", "owner": "Mr. Patel",
      "url": "https://khushidiagnosticcentre.com/",

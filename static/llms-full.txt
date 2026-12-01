@@ -1478,6 +1478,14 @@ Custom software to run the diagnostic centre. Owner: Mr. Patel.
 02
 EuroNex Automotive, Quebec, Canada
 Garage booking system and inventory management, deployed on a VPS. Owner: Giriraj.
+In their words
+What owners said, signed and named.
+“They built custom software for our diagnostic centre around how we actually work, not a generic template.”
+Mr. Patel
+, Owner, Khushi Diagnostic Centre
+“They built and deployed our garage booking system and inventory management on our own server.”
+Giriraj
+, Owner, EuroNex Automotive
 Who you work with:
 Jai Bhagwan, Founder. 11 years in enterprise IT, 9 in RPA and AI automation; UiPath certified; formerly a UiPath Technical Architect.
 LinkedIn
@@ -1600,6 +1608,11 @@ Part of the 20+ businesses we have built for.
 01
 Haus Infra Engineering
 Online portfolio with auto-booking synced to the calendar. Owner: Himanshi.
+In their words
+What owners said, signed and named.
+“They built our online portfolio with bookings that sync automatically to our calendar.”
+Himanshi
+, Owner, Haus Infra Engineering
 Who you work with:
 Jai Bhagwan, Founder. 11 years in enterprise IT, 9 in RPA and AI automation; UiPath certified; formerly a UiPath Technical Architect.
 LinkedIn
@@ -1694,6 +1707,11 @@ Part of the 20+ businesses we have built for.
 01
 Lettstart Design
 Admin dashboard linked to an AI agent. Owner: Gagan.
+In their words
+What owners said, signed and named.
+“Agentic AI Automation built our admin dashboard and linked it to an AI agent. They understood what we needed and delivered it.”
+Gagan
+, Owner, Lettstart Design
 Who you work with:
 Jai Bhagwan, Founder. 11 years in enterprise IT, 9 in RPA and AI automation; UiPath certified; formerly a UiPath Technical Architect.
 LinkedIn
